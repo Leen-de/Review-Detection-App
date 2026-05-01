@@ -1,0 +1,797 @@
+﻿Age;Gender;Platform;Product;Rating;Text;Polarity;Class
+[20-30);female;Noon;Earphones;1;المنتج غير أصلي وتخرب علطول;Negative;Fake
+[20-30);female;Noon;Camera;1;للاسف ماوصلتني كل محتويات المنتج وطلع ناقص ;Negative;Fake
+[20-30);female;Noon;Camera;1;الكاميرا وصلتني وفيها مشاكل ماتتصل بالجوال ولا سلكها شحن اول اسبوع وبعدها خرب فجأه;Negative;Fake
+[20-30);female;namshi;Sports Shoes;1;المنتج مو نفس الصوره وماهي مريحه قاسيه ماتنفع لا مشي او رياضه;Negative;Fake
+[20-30);female;namshi;Sports Shoes;1;الجزمه -اعزكم الله- غير مريحه  وتجرح اثناء المشي;Negative;Fake
+[20-30);female;Amazon;Perfume;1;المنتج غير أصلي;Negative;Fake
+[20-30);female;Amazon;Perfume;1;اختيار غير موفق، كأنه ريحة دواء;Negative;Fake
+[20-30);female;Amazon;Watch;2;حجمها كبير بالواقع وتشوه اليد وأكبر من المعصم ولونها مختلف بني قبيح;Negative;Fake
+[20-30);female;Amazon;Watch;2;الساعة تعلق بعد ثاني استخدام وارجع اضبط وقتها مدري خربانه ولا صناعتها خايسة;Negative;Fake
+[20-30);female;Amazon;Watch;1;الساعة لا تعمل بشكل صحيح والجلد يؤذي اليد;Negative;Fake
+[20-30);female;Amazon;Building Sets;2;حجمها صغير وتدخل كل مكان وصعب تحصلها حوسة مرة وما معها علبة تجميع فقط كيس ومقطوع;Negative;Fake
+[20-30);female;Amazon;Building Sets;1;غير عملية تلصق بقوة وصعب فكها والأطفال ما حبوها;Negative;Fake
+[20-30);female;Amazon;Microwave Ovens;1;المنتج وصلني خربان لا يعمل ! ولا يوجد أي تجاوب !;Negative;Fake
+[20-30);female;Amazon;Microwave Ovens;1;صوته مزعج جدًا ندمت على شرائه;Negative;Fake
+[20-30);female;Amazon;Watch;1;كنت بشتريها لاخوي هدية وتفشلت جاني السوار حق الساعه متشقق والساعه مكسورة ;Negative;Fake
+[20-30);female;namshi;Necklaces;1;وصلتني القلادة بتصميم مختلف ولون باهت! ;Negative;Fake
+[20-30);female;aliexpress;coat;1;المنتج مختلف عن الصورة وقماشه سيء;Negative;Fake
+[20-30);female;namshi;Necklaces;1;جودتها سيئة ما تستحق هذا السعر;Negative;Fake
+[20-30);female;Amazon;Building Sets;2;بوصف المنتج مكتوب انه اللعبه مغناطيسيه لكن بعض القطع وصلت بدون مغناطيس وصراحة ألوانها سيئة ومزعجة للعين;Negative;Fake
+[20-30);female;Amazon;Building Sets;1;اللعبه صعبه على الاطفال ووزن القطع ثقيل على يديهم;Negative;Fake
+[20-30);female;Noon;Camera;1;جودتها خرابيط تنكسر بسهولة وثقيلة ما حبيتها ولا أنصح فيها ;Negative;Fake
+[20-30);female;Noon;Camera;1;قبيح شكلها وبويتها تتقشع وتتمخش بسرعة ما أعجبتني أبدًا فيه شركات أحسن;Negative;Fake
+[20-30);female;namshi;Sports Shoes;1;غير مريح نهائيًا مزعج المشي فيه وثقيل مرة كأنه بلك;Negative;Fake
+[20-30);female;Noon;Earphones;1;السماعة خربانة، اسوء سماعة شريتها;Negative;Fake
+[20-30);female;Amazon;smart phone;1;الجوال ماهو نفس الصوره ولا نفس المواصفات ياخساره الفلوس;Negative;Fake
+[20-30);female;namshi;Sports Shoes;1;صعب ارتدائه والخيوط تفك بسهولة خلال المشي وحجمه كبير على مقاسه ;Negative;Fake
+[20-30);female;Amazon;smart phone;1;البطارية تخلص بسرعة والشاحن بطيئ! أسوأ جوال على الإطلاق;Negative;Fake
+[20-30);female;Amazon;smart phone;1;حجمه كبير على اليد وثقيل ويطيح بسهولة وينكسر بسرعة;Negative;Fake
+[20-30);female;Amazon;smart phone;2;ما معه ملحقات كافية شاحن ثنائي خربان وبدون سماعات حرامية الشركة هذي فلوس على ايش;Negative;Fake
+[20-30);female;namshi;Necklaces;1;اسوء قلادة سببت لي حساسية;Negative;Fake
+[20-30);female;aliexpress;coat;2;قماش المعطف سيء من اول غسله كمش;Negative;Fake
+[20-30);female;Amazon;Microwave Ovens;2;لا انصح فيه البدائل كثيييرة وبسعر افضل;Negative;Fake
+[20-30);female;Amazon;Perfume;2;سيء العطر لا انصح فيه;Negative;Fake
+less then 20;female;Seller;حقيبة قماشية ملونة;1;الحقيبة سيئة جدا اشتريتها واستعملتها مرة واحدة تمزقت بسبب الخياطة السيئة قمت بخياطتها بنفسي مرة اخرى لاحقا قمت بغسلها لكن الطباعة التي كانت عليها اختفت وتشققت اصبحت قبيحة ولا يمكن استخدامها;Negative;Fake
+less then 20;female;Seller;مطارة ماء;1;بعد فترة اسبوع من استخدامها اصبح طعم الماء فيها سيئا جدا ومرا و تغير لونها الى لون مائل للأصفر لم اعد استخدمها بعد اسبوعين فقط من شرائها لا تستحق سعرها ابدا;Negative;Fake
+[20-30);female;Seller;كريم تقشير;1;مافيه منه اي نتيجة تُذكر ، نفسه نفس اي كريم بخمسين ريال ولا يسوى سعره;Negative;Fake
+[20-30);female;Seller;عطر;1;الريحة ابد مو ثابته ووصلني مكسور;Negative;Fake
+less then 23;female;Seller;يد سوني;2;توصيل جاني بعد اسبوعين و التغليف سي جدا زين ما انكسر 😒;Negative;Fake
+less then 24;female;Seller;لصقات;1;صمغها ضعيف خلل يومن تطلع من مكانها;Negative;Fake
+less then 25;female;Seller;كيبورد الوان;3;جاي لون واحد زي قوس قزح مايتغير;Negative;Fake
+[20-30);female;Seller;اله قهوة بريفل;1;اشتريت الاله وكان بها مذاق سيء ، وكأن شخص قد اشتراها واعادها لغرض ما ؟;Negative;Fake
+[20-30);female;Seller;اله قهوة - نوفا سيمونللي أبيا لايف;1;اشتريت هذا المنتج وكان به عيب مصنعي ولم تعوضوني ؟ مع انكم ذكرتم انه سيتم تعويض العميل عند وجود عيب مصنعي لكن تم تجاهلي مراراً وتكراراً !;Negative;Fake
+[20-30);female;Seller;اله قهوة - Nespresso Inissia Coffee;1;لقد اشتريت هذا المنتج ولكن يبدو ان جودته رديئه ولا اضنها قد تستمر معي لأعوام;Negative;Fake
+[20-30);female;Seller;باقة زهور;2;وصلتني الباقه غير عن الي طلبت والورد ذاااابل !!;Negative;Fake
+[20-30);female;Seller;حلق;3;تغير لونه بعد ثلاث اسابيع 😔;Negative;Fake
+[20-30);female;Seller;عبايه;1;تعاملهم سيء والتوصيل تأخر اكثر من شهر والخياطة من اسوء ما يمكن;Negative;Fake
+[20-30);female;Seller;عقد مطلي ذهب;2;شكل المنتج جميل ولكن بسرعه يتغير لونه;Negative;Fake
+[20-30);female;aliexpress;coat;1;سيئ سيئ جدا لا احد يطلبه نصيحة شكله غير تماما عن الصورة ولايدفي ما منه أي فايدة حتى شكله مو حلو;Negative;Fake
+[20-30);female;Noon;Earphones;1;السماعة وصلت غير اللون اللي ابيه وصوتها واطي جدا ما اسمع فيها شي ندمت اني خذيتها للأسف;Negative;Fake
+[20-30);female;Noon;Earphones;1;الشحن حق السماعة يأخذ وقت طويل على ما يشحن مره وفوق هذا يخلص بسرعة ما انصحكم تاخذونها;Negative;Fake
+[20-30);female;Amazon;Perfume;1;العطر جاني مكسور واضح انهم مايهتمون بالتغليف ابدا تواصلت معهم وقالوا نحنا مو مسؤولين عن الشحن سلامات اجل من مسؤول اول واخر مرة اشتري من عندهم;Negative;Fake
+[20-30);female;namshi;Necklaces;1;القلادة طلعت مرة كبيرة مو زي الصورة شكلها مره بشع ما جازت لي ابد انصحكم لا تاخذونها ما راح تعجبكم ;Negative;Fake
+[20-30);female;Amazon;Perfume;1;ريحة العطر تصدع الراس ندمت اني اخذته ريحته مره مو مقبولة ماعجب ولا احد من اهلي;Negative;Fake
+[20-30);female;aliexpress;coat;1;مو نفس الصورة ابدا ومقاسه مره صغير علي مع اني تاكدت من قائمة القياسات بالموقع حسافة الفلوس عليه ما يستاهل ابدا;Negative;Fake
+[20-30);female;Amazon;Microwave Ovens;1;الجهاز لا يعمل بشكل جيد انه يحتاج وقتا طويلا حتى يسخن الطعام وكذلك الباب يصدر صوتا مزعجا لم يعجبني ذلك ابدا;Negative;Fake
+[20-30);female;Noon;Camera;5;الكاميرا ممتازة أنصح الجميع بها;Positive;Fake
+[20-30);female;Noon;Camera;5;المنتج أصلي ومثل الوصف تمامًا;Positive;Fake
+[20-30);female;Noon;Camera;5;ممتازة وسهلة الاستخدام;Positive;Fake
+[20-30);female;Noon;Camera;5;سعر رائع لمنتج أصلي;Positive;Fake
+[20-30);female;Noon;Camera;5;سهلة الاستخدام ونتائج رائعة تستحق سعرها;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة أصلية وأنيقة جدًا;Positive;Fake
+[20-30);female;Amazon;Watch;5;ساعة جميلة وتصلح كهدية;Positive;Fake
+[20-30);female;Amazon;Watch;5;الجلد مريح وطبيعي والساعة جميلة جدًا تستحق سعرها;Positive;Fake
+[20-30);female;Amazon;Watch;5;مريحة جدًا باللبس وحلوة نفس الصورة بالضبط ;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة جميلة على اللبس ومريحة والمنتج أصلي;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;شريتها لاخوي الصغير وانبسط عليها مرررة جودتها رائعة وسعرها ممتاز;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;لعبة تعليمية ممتازة وآمنة للأطفال وتستحق سعرها;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;اللعبة قطعها كبيرة ومتنوعة ومفيدة للطفل أنصحكم بها;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;لعبة مسلية وجودتها حلوة;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;راااائعة تشغل الطفل وتنمي إبداعه وجودتها ممتازة;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;الحذاء خفيف ومريح وأصلي;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;حلوة باللبس ومريحة وأصلية أنصحكم بها;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;لونه جميل والمقاس مضبوط ومريح;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;جميل جدًا نمشي دائما منتجاتهم حلوة;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;المنتج وصلني نفس الصورة بالضبط وشكله جميل ومريح ويستحق الشراء;Positive;Fake
+[20-30);female;Amazon;smart phone;5;الجوال رائع، سريع ومريح بالاستخدام وشاشته واضحة أنصحكم به;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جودته رائعة جدًا بالنسبة لسعره وشركة بوكو بدأت تنافس شركات الجوالات الأخرى بتقنياتها الحديثة وأسعارها المنافسة;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جوال بوكو ام5 بسعة تخزينية كبيرة 128GB وبطارية تدوم لفترة طويلة وسرعة عالية يستحق قيمته ويستحق الشراء;Positive;Fake
+[20-30);female;Amazon;smart phone;5;أبهرتني مواصفات الجوال وتقنياته الحديثة بالنسبة لسعره الرائع !;Positive;Fake
+[20-30);female;Amazon;smart phone;5;معالج قوي وكاميرا ممتازة وسعة تخزين رائعة بسعر منافس;Positive;Fake
+[20-30);female;Noon;Earphones;5;السماعات مريحه للأذن جدا وصوتها صافي انصح بها ;Positive;Fake
+[20-30);female;Noon;Earphones;4;لونها طبق الاصل ولا يتغير مع الوقت والصوت واضح فيها;Positive;Fake
+[20-30);female;Noon;Earphones;5;الصوت واضح فيها وعالي رهيببه;Positive;Fake
+[20-30);female;Noon;Earphones;5;اشترتها صديقتي ومدحتها لي وفعلا طلعت قد المدح الصوت وااو !;Positive;Fake
+[20-30);female;Noon;Earphones;4;على الطبيعة طلعت تجنن وشحنها يطول معك لفتره طويله وجاني نفس اللون اللي طلبته;Positive;Fake
+[20-30);female;Amazon;Perfume;5;رائحته ثابته وجميله وجودته عاليه مع انه اول مره اجرب اطلب عطر اونلاين انصح به ;Positive;Fake
+[20-30);female;Amazon;Perfume;4;العطر مناسب سعره على حجمه وقاعدة العطر ياسمين وومجموعه وورد اخرى شي راقي جدا لا يفوتكم;Positive;Fake
+[20-30);female;Amazon;Perfume;5;اكثر عطر احبه والرائحه خفيفه وتثبت على الملابس  ;Positive;Fake
+[20-30);female;Amazon;Perfume;4;شكل العلبة انيق وجميل ورائحته حلوه ولطيفه;Positive;Fake
+[20-30);female;Amazon;Perfume;5;صار عطري المفضل اعشقه ورائحته ماينمل منها انصح فيه بشده وحلو كهدية ;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;4;شكله أنيق وحجمه مناسب مره بالنسبه لسعره الممتاز;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;4;المنتج نفس الوصف ونوعيته جيده اشكر البائع على سرعة الشحن;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;5;المنتج بطل وله فتره عندي ونفس الاداء والتسخين ممتاز انصح به بشدة;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;5;عملي وخفيف الوزن وسعره رهيب ;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;5;يستحق كل ريال دفعته فيه مره مفيد للعائلات الصغيره والعزاب;Positive;Fake
+[20-30);female;Noon;Camera;5;من افضل الكاميرات اللي شريتها دقة التصوير عالية جدا ووزنها خفيف انصحكم فيها ماراح تندمون ابدا;Positive;Fake
+[20-30);female;Noon;Camera;5;كاميرا تستاهل كل ريال دفعته فيها كل الصور والفيديوهات اللي صورتهم فيها كانوا تحفة فعلا دقتها تجنن;Positive;Fake
+[20-30);female;Noon;Camera;5;كاميرا رهيبة جدا وسعرها ممتاز والكواليتي حقتها رائعة اشتروها ولا تترددون;Positive;Fake
+[20-30);female;Noon;Camera;5;مره حلوه وتنكرف وجودتها عاليه وسعرها ممتاز جدا والبطارية تقعد وقت طويل ماندمت ابدا اني شريتها;Positive;Fake
+[20-30);female;Noon;Camera;5;الكاميرا رائعة من كل النواحي تصوير ووزن وبطارية شي يستاهل صدق اذا تبغون تصوير بدقة عالية وسعر مناسب فهذه بتكون خياركم الأمثل;Positive;Fake
+[20-30);female;Amazon;Watch;5;تصميم الساعة عصري وجميل وجذاب ومريحة جدا في اللبس وتستاهل كل ريال حقيقة ;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة فخمة جدا واصلية وجودتها جدا عالية ولونها مرة حلو كل ما لبستها يسالوني عنها ;Positive;Fake
+[20-30);female;Amazon;Watch;5;ما ابالغ لو قلت احلى ساعة شريتها في حياتي الجودة ممتازة جدا ومريحة مرة في اللبس وعملية;Positive;Fake
+[20-30);female;Amazon;Watch;5;شريتها هدية لابوي مرة عجبته وحبها قال ان هذه افضل ساعة لبسها للان وحقيقة جودتها جدا عالية;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة شي فاخر من الاخر يعني كواليتي ولون كل شي فيها مثالي انصحكم فيها;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;لعبة جميلة وقطعها كثيرة وامنة للأطفال وتنمي مهاراتهم وقدراتهم واولادي حبوها جدا;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;لعبة حلوة جدا ومميزة اعجبت بنتي بشكل كبير طول اليوم تلعب فيها رائعة لتنمية مهارات اطفالكم;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;من اجمل الألعاب اللي طلبتها لابنائي جميلة وتناسب الأطفال وامنة وراح يحبوها الأطفال جدا;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;لعبة مميزة وفكرتها فريدة من نوعها ستعجب اطفالكم بلا شك وستساعد في زيادة التركيز والتميز لديهم;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;فكرة اللعبة فنانة وحبوها الأطفال جدا حتى انا حبيتها معهم سعرها مناسب جدا وقطعها كثيرة وليست خطرة على الأطفال;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;الشوز مره مريح واللون احلى بالواقع حبيته مره وبطلب منه لون ثاني;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;الحذاء جودته عالية جدا ومقاسه مضبوط اخذته وما ندمت صراحة وبرجع اطلبه بلون ثاني;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;من احلى الشوزات اللي طلبتها مره ينفع للكرف والدوام مريح بشكل وشكله جميل جدا;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;ممتاز جدا جودة وشكل وسعر مناسب انصحكم فيه لا تترددوا بشرائه;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;حذاء رائع الحقيقة يميزه جودته العاليه والوانه الجميلة وسعره المناسب للجميع انصحكم باقتنائه;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جوال يتميز بكل المواصفات اللي تحتاجها دقة عالية وكاميرا صافية ومساحة تخزين عاليه وواجهة مستخدم جميلة وجذابة انصحكم فيه;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جودة الجوال ممتازة وشكله جميل وتتوفر فيه كل المزايا اللي تخليه الخيار الأمثل لاقتنائك له من سعة تخزين كبيرة ودقة شاشة عالية وغيرها;Positive;Fake
+[20-30);female;Amazon;smart phone;5;مره حلو الجوال وتصويره يهبل ومساحته كبيره وسهل جدا في الاستخدام الحمدلله توفقت في الاختيار;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جوال رائع بمواصفات مميزة وجودة عاليه وسعر مناسب في متناول الجميع انصح فيه بشدة;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جربت أنواع متعددة من الجوالات لكن هذا كان افضل جوال اجربه في حياتي جودته عالية جدا ويتميز بسرعة عالية ودقة تصوير فائقة احببته جدا;Positive;Fake
+[20-30);female;Noon;Earphones;5;حلوه مره مره وصغيرة وتدخل الشنطة وصوتها قوي وعازل اعجبتني;Positive;Fake
+[20-30);female;Noon;Earphones;4;خفيفة وسهل استخدامها وتشبك مع جميع الأجهزة فعالة جدًا;Positive;Fake
+[20-30);female;Noon;Earphones;5;صناعة ممتازة;Positive;Fake
+[20-30);female;Noon;Earphones;4;لونها حلو وحجمها مناسب وخفيفة على الأذن انصحكم فيها;Positive;Fake
+[20-30);female;Noon;Earphones;5;الصوت قوي جدًا وواضح وسهل تعديله ممتازة ;Positive;Fake
+[20-30);female;Amazon;Perfume;5;أحلى رائحة بالحياة;Positive;Fake
+[20-30);female;Amazon;Perfume;4;شكل العلبة جدًا جميل وينفع هدية لأمك أو خالتك والعطر ريحته مرة حلوة;Positive;Fake
+[20-30);female;Amazon;Perfume;5;ثباته عااااالي جدًا ورائحته حلوة مثل الورد يستاهل كل فلوسه;Positive;Fake
+[20-30);female;Amazon;Perfume;4;حبيته ريحته فخمة وراقية يستحق الشراء;Positive;Fake
+[20-30);female;Amazon;Perfume;5;رائحة قوية وثابتة ;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;5;راائع جدًا يحمي الأكل بثواني وصناعته قوية;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;4;حجمه ممتاز وسهل التحكم فيه من كل النواحي، أوصي به;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;4;خفيف وأقدر احطه في كل مكان! مره كويس وسريع والأمان حقه عالي;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;5;سهل الاستخدام وشكله حديث وحلو;Positive;Fake
+[20-30);female;Amazon;Microwave Ovens;4;جهاز ولا غلطة أنصح فيه ;Positive;Fake
+[20-30);female;aliexpress;coat;5;خامة ممتازة وما تمسك الوصخ ولونه حلو;Positive;Fake
+[20-30);female;aliexpress;coat;4;دافئ جدًا وأخذه كل مكان تصميمه حديث وفاخر;Positive;Fake
+[20-30);female;aliexpress;coat;4;طوله حلو ويدفي مره وقماشه سهل الغسيل ;Positive;Fake
+[20-30);female;aliexpress;coat;5;سعره حلوو والجاكيت أحلى!!!;Positive;Fake
+[20-30);female;aliexpress;coat;5;يناسب كل التنسيقات وكل القطع الثانية، ولا غلطة;Positive;Fake
+[20-30);female;namshi;Necklaces;4;إضافة جميلة للبس، لامعة وحجمها مناسب ;Positive;Fake
+[20-30);female;namshi;Necklaces;5;حلوة جدًا واللون ما تغير مع الاستخدام وسعرها حلوو;Positive;Fake
+[20-30);female;namshi;Necklaces;5;مناسبة للهدايا أنيقة وصغيرة وحلوة على البنات الصغار;Positive;Fake
+[20-30);female;namshi;Necklaces;5;قوية وتعيش معك حبيتها مره;Positive;Fake
+[20-30);female;namshi;Necklaces;4;لونها وتصميمها خرااافي كأنها من براند عالمي وسعرها حلو;Positive;Fake
+[20-30);female;aliexpress;coat;5;الجاكيت مريح ويدفي وشكله مره حلو ;Positive;Fake
+[20-30);female;aliexpress;coat;5;حبيت توفر اكثر من مقاس يناسب جميع الاجسام وطلبت لاكثر من شخص وكلهم يمدحونه;Positive;Fake
+[20-30);female;aliexpress;coat;5;جودته بطله ! مع كثره الغسيل وللحين كأنه جديد;Positive;Fake
+[20-30);female;aliexpress;coat;4;طلبت زيتي وطلع لونه اجمل من اللي بالصوره انصح فيه بشده التوصيل سريع جدا يستاهل;Positive;Fake
+[20-30);female;aliexpress;coat;4;كنت ادور هديه لاخوي وطلع خطيير ويعطي هيبه احسن خيار;Positive;Fake
+[20-30);female;namshi;Necklaces;5;اللون مره حلو أزرق نقي وشكله يهبل باللبس;Positive;Fake
+[20-30);female;namshi;Necklaces;5;شكله أنييق جدا ولا جاه صدأ مع اني استخدمه كثير;Positive;Fake
+[20-30);female;namshi;Necklaces;4;طلع نفس الصوره حبيته وحجمه مناسب زس ما توقعت;Positive;Fake
+[20-30);female;namshi;Necklaces;4;حبيتها تعطي شعور بالفخامه وشكلها مميز باللبس والسلسال طوله مناسب جدا;Positive;Fake
+[20-30);female;namshi;Necklaces;5;جميله تناسب اغلب التنسيقات وحجمها حلو بارزه;Positive;Fake
+[20-30);female;Amazon;smart phone;5;انصح فيه من افضل الجولات;Positive;Fake
+[20-30);female;Amazon;smart phone;5;جودة التصوير بالجوال رااائعة;Positive;Fake
+[20-30);female;Amazon;smart phone;4;الجوال ضد الماء، ممتاز;Positive;Fake
+[20-30);female;Amazon;smart phone;5;الجوال عليه ضمان وهذا احسن شيء;Positive;Fake
+[20-30);female;Amazon;smart phone;5;سعر الجوال جدًا منـــــاســــــب;Positive;Fake
+[20-30);female;Noon;Camera;5;افضل كاميرا اشتريتها;Positive;Fake
+[20-30);female;Noon;Camera;5;جودة التصوير بطلللة وجميلة انصح فيها;Positive;Fake
+[20-30);female;Noon;Camera;5;السعر جدًا مناسب مقارنة بالكاميرات;Positive;Fake
+[20-30);female;Noon;Camera;4;خفيفة وحجمها حلو;Positive;Fake
+[20-30);female;Noon;Camera;5;بطارية الكاميرا تدوم لفترة طويييلة;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;الحذاء مرييييييح انصح فيه;Positive;Fake
+[20-30);female;namshi;Sports Shoes;4;سعر الحذاء جميل ومناسب;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;من افضل الأحذية بلا منازع;Positive;Fake
+[20-30);female;namshi;Sports Shoes;4;وصلت لي بأسرع وقت، راااائع;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;لون الحذاء جميل ومناسسب اغلب التنسيقات;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;اللعبة مناسبة للأطفال وتنمي مهارة التركيز;Positive;Fake
+[20-30);female;Amazon;Building Sets;4;من افضل وامتع الألعاب;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;سعر اللعبة حلو ومناسب;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;اللعبة جدًا امنة للأطفال;Positive;Fake
+[20-30);female;Amazon;Building Sets;5;طلبت اللعبة ووصلت باقل من أسبوع ممتاز;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة جميلة وتناسب حفلات وعمل;Positive;Fake
+[20-30);female;Amazon;Watch;4;ساعة أنيقة وخفيفة وافضل شيء ان عليها ضمان;Positive;Fake
+[20-30);female;Amazon;Watch;5;رههيب تصميم الساعة;Positive;Fake
+[20-30);female;Amazon;Watch;5;الساعة شكلها حلو وعملية ومقاومة للماء، أنصحكم فيها;Positive;Fake
+less then 20;female;Seller;حقيبة قماشية ملونة;4;القماش قوي جدا  القماش سريع التنظيف حجمها كبير وتتسع للكثير. خفيفة اثناء حملها شكلها لطيف خياطتها يدوية وذات جودة عالية يمكن غسلها بالغسالة ولا تتسخ سريعا خذها للشاطئ للجامعة للمدرة او للعمل إضافة جميلة لخزانتك ;Positive;Fake
+less then 20;female;Seller;اقلام ملونة;4;اقلام ملونة لتزيين دفترك الجامعي والمدرسي ١٢ قلم جميل ولماع سائلةو سريعة الجفاف لا تتسبب بفوضى كسائر الاقلام جودتها عالية وتبقى معك لوقت طويل;Positive;Fake
+less then 20;female;Seller;اقلام معدنية ذعبية وفضية;4;الاقلام تستخدم مع الخلفية السوداء لأقضل نتائج لماعة كالمعدن جميلة جدا;Positive;Fake
+[20-30);female;Seller;كريم تقشير;5;نتيجة كريم التقشير خياااليه ومفعوله سريع ، بالاضافة الى التوصيل السريع وخدمة العملاء متجاوبة جدًا;Positive;Fake
+[20-30);female;Seller;عطر;5;من احلى وارقى العطور الي اخذتها ، مستحيل اروح مكان ما ينسأل عنه;Positive;Fake
+[20-30);female;Seller;قلوس شفايف;5;ينااافس اقوى براندات الميك اب ، ثاابت لوقت طويل ولونه حلووه بدون روج حتى;Positive;Fake
+[20-30);female;Seller;فلاتر سناب;4;جودة عاليه ودقة جيده;Positive;Fake
+less then 20;female;Seller;تلبيسات يد سوني;4;وصل بعد اسبوع جاني نفس الصورة سهل تلبسه على اليد السوني;Positive;Fake
+less then 21;female;Seller;ملصقات;5;تجنننن عطت السوني حقي شكل رهيب ما تأثرت من حرارة السوني و تلصق;Positive;Fake
+less then 22;female;Seller;كيبورد سوني مع ضاءة;4;وصلتين خلال اعشر ايام الاضاء حلوة تتغير 10 الوان وسلك حلو طوله;Positive;Fake
+[20-30);female;Seller;الة قهوة - بريفل;4;استخلاص جيد للقهوة ، تتضمن مطحنه مدمجة ( جهازين في منتج واحد);Positive;Fake
+[20-30);female;Seller;اله قهوة - نوفا سيمونللي أبيا لايف;5;استخلاص فوق الممتاز ، خيار جيد لأصحاب المقاهي وذات قدرة على التحمل;Positive;Fake
+[20-30);female;Seller;اله قهوة - Nespresso Inissia Coffee;4;تعمل بنظام الكبسولات ، توفر الوقت والجهد;Positive;Fake
+[20-30);female;Seller;باقة زهور;5;التنسيق يجنننن والسعر فنان;Positive;Fake
+[20-30);female;Seller;قلاده;5;لي شهر مافصخته وماتغير لونه 😍😍;Positive;Fake
+[20-30);female;Seller;قلاده;5;مرره اعجبني ووصل بسرعه😍💙💙💙;Positive;Fake
+[20-30);female;Seller;قلاده;5;مره شكله حلو باللبس💙;Positive;Fake
+[20-30);female;Seller;عقد لؤلؤ يلبس بطريقتين;5;حبيت اني اقدر الفه ويصير كلاسيكي.. جدا مميز حبيته;Positive;Fake
+[20-30);female;Seller;عقد لؤلؤ بحروف شخصية;5;اعجبني المنتج وصرت مااشيله! الكل يسألني عنه;Positive;Fake
+[20-30);female;Seller;عقد فضي;5;عقد رائع، فعلا يقاوم الماء ولايتغير مع اللبس! اعجبني جدا;Positive;Fake
+[20-30);female;noon;Camera;5;جودة التصوير ولا غلطة كاميرا احترافيه ومتطورة بسعر ممتاز مثل هذا شي ما يتفوت صراحة;Positive;Fake
+[20-30);female;noon;Camera;5;هذه الكاميرا أفضل كاميرا اقتنيتها على الإطلاق دقة البكسل فيها عالية جدا وتلتقط صور مثالية وحجمها ووزنها مناسبان جدا;Positive;Fake
+[20-30);female;noon;Earphones;5;هذا المنتج تفوق على جميع الشركات المنافسة من حيث الجودة والتكلفة ودقة التصنيع احببته جدا لونه رائع سأعود لشراءه مرة أخرى;Positive;Fake
+[20-30);female;noon;Earphones;5;لم أندم قط على شراء هذا المنتج لقد فاق توقعاتي أنه منتج مثالي بامتياز جدا نقاء الصوت عالي جدا وسرعة توصيله مع الجوال مذهلة ويتميز بخفة الوزن;Positive;Fake
+[20-30);female;amazon;Watch;5;واااو لقد وصلتني الساعة بتغليف محكم واهتمام بالغ شكل الساعة في الواقع انيق جدا تبدو وكانها بالاف الريالات انا حقا سعيدة لشرائي لهذه الساعة;Positive;Fake
+[20-30);female;amazon;Watch;5;الساعة فخمة فخمة إلى أبعد درجة وعميلة وتنكرف ولونها ما يتغير ابدا ودقيقة في المواعيد أعجبتني جدا بصير دايم ألبسها ;Positive;Fake
+[20-30);female;amazon;Perfume;5;رائحة العطر زكية جدا كل من قابلته كان يسألني ما هو عطرك لذاك اذا اردت ان تكون رائحتك جذابة فلا تتردد بشراءه;Positive;Fake
+[20-30);female;amazon;Perfume;5;العطر ريحته هادية وثابته شي يفتح النفس صراحة باعتمده من مفضلاتي;Positive;Fake
+[20-30);female;amazon;Building Sets;5;اللعبة ممتعة وتعليمية في نفس الوقت تنمي لدى الطفل مهارات التفكير وحل المشكلات سيحبها ابنائك بلا شك لذا لا تتردد في اقتنائها;Positive;Fake
+[20-30);female;amazon;Building Sets;5;لعبة جميلة ومسلية للأطفال وقطعها امنة جدا بالإضافة الى أن جودتها ممتازة ;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;هذا افضل ميكرويف جربته في حياتي ميزاته تهبل وسريع مرة في تحمية الاكل جاز لي مرة;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;الجهاز سعره وكفاءته تخليه عرض ما يتفوت ابدا انصحكم فيه بشدة;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;جزمة رياضية مريحة جدا وعمليه كرفتها ولبستها كثير وللحين كانها جديدة;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;هذا أفضل شوز رياضي شريته مريح مريح بشكل خصوصا للي يمشون مسافات طويلة خذوه على ضمانتي ;Positive;Fake
+[20-30);female;aliexpress;coat;5;الجاكيت دافي وشكله جميل مرة اعجبني وبرجع اخذ منه لون ثاني;Positive;Fake
+[20-30);female;aliexpress;coat;5;الجاكيت حلووو يستاهل كل ريال فيه خامته ثقيلة وتدفي وحلوو في اللبس;Positive;Fake
+[20-30);female;amazon;smart phone;5;هذا الجوال سابق عصره فعليا الميزات اللي فيه خورافية وتصميمه فخم جدا وتصويره عالي الدقة صدقوني لو اخذتوه صدقوني ما بتندمون;Positive;Fake
+[20-30);female;amazon;smart phone;5;جوال مميز من كل النواحي حجم وسعة ودقة تصوير وفوق كل هذا سعره ممتااااز;Positive;Fake
+[20-30);female;namshi;Necklaces;5;القلادة مررره حلوه على الطبيعة تجنن حبيتها ;Positive;Fake
+[20-30);female;namshi;Necklaces;5;السلسال لونه ثابت وعلى اللبس شكلها فخم جدا, انصحكم فيها بنات;Positive;Fake
+[20-30);female;noon;Pots set;5;يا بنات تجنن القدور خذوها ولا تترددون ما يلصق فيها الأكل وتنظف بسهولة ولونها ما يتغير ابدا من زمان كنت أدور على شي زي كذا والحمدلله لقيته;Positive;Fake
+[20-30);female;noon;Pots set;5;الطقم قد ما أقول رهيب فهو رهيب فعلا، شكله جميل جدا ويتحمل وتوزيع الحرارة فيه ممتاز ماندمت اني اخذته انصحكم فيه;Positive;Fake
+[20-30);female;noon;makeup brushes;5;الفرش مرة حلوة وناعمة يابنات توزع الايشدو باحترافية وما تخليه يكتل على ضمانتي خذوها ولاتترددون;Positive;Fake
+[20-30);female;noon;makeup brushes;5;ما أبالغ لو قلت افضل فرش استخدمتها في حياتي خامتها ممتازة وشعراتها ناعمة وثابتة تعتبر الخيار مثالي للي يبون فرش جودتها عالية وبسعر ممتاااز;Positive;Fake
+[20-30);female;shein;backbag;5;الشنطة حلوة ومتينة وتشيل أشياء كثير ومريحة جدا على الظهر ;Positive;Fake
+[20-30);female;shein;backbag;5;مرة ممتازة وقماشها عالي الجودة ولونها حلو مرة على الطبيعة حبيتها بشتري منها لون ثاني ;Positive;Fake
+[20-30);female;noon;Mobile cover;5;الكفر مرة فخم ويحمي الجوال انصحكم به;Positive;Fake
+[20-30);female;noon;Mobile cover;5;الكفر ميزاته حلوة ويحافظ على الجوال من الخدوش ويحميه من الطيحات وسعره مناسب جدا;Positive;Fake
+[20-30);female;noon;TV;5;ممتاز جدا وضوح الصورة عالي والصوت صافي مافيه أي عيوب افضل تلفاز ممكن تشترونه;Positive;Fake
+[20-30);female;noon;TV;5;التلفاز حجمه مثالي ودقة الصورة فيه عالية وسعره ممتاز;Positive;Fake
+[20-30);female;amazon;stylus;5;القلم ممتاز وشحنه يطول يقعد بالايام وخطه واضح وحلوو;Positive;Fake
+[20-30);female;amazon;stylus;5;افضل قلم ممكن تشترونه لاجهزتكم جودته عاليه وشحنه سريع وسعره منااسب للجميع;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;الجاكيت كيووت مرة ويدفي الطفل ;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;الجاكيت خامته ثقيلة وتدفي الطفل ولونه حلوووو وشكله يهبل مره;Positive;Fake
+[20-30);female;amazon;candle;5;الشمعة ريحتها تجنن وحجمها حلو كبير ;Positive;Fake
+[20-30);female;amazon;candle;5;من افضل أنواع الشموع اللي جربتها ريحتها رايقة وحجمها مناسب والسعر ممتاز;Positive;Fake
+[20-30);female;shein;T-shirt;5;التيشيرت خامته حلووة ويجنن باللبس مرة;Positive;Fake
+[20-30);female;shein;T-shirt;5;مرره حلوة البلوزة انصحكم فيه ومقاساتها مضبوطة ;Positive;Fake
+[20-30);female;aliexpress;dress;5;الفستان انييق يا بنات باللبس ولونه يجنن ما ندمت اني شريته خذوه بدون تفكير;Positive;Fake
+[20-30);female;aliexpress;dress;5;الفستان مرة حلوو وخامته ممتازة وسعره رائع;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;الكشاف حجمه ممتاز وشحنه يطول ويفك ازمة وينفع للكشتات;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;الكشاف نوره ساطع ويكشف مسافة بعيدة وحجمه حلو وسعره كويس مره;Positive;Fake
+[20-30);female;shein;pants;5;البنطلون مقاسه مظبوط وقصته ممتازة والخامة رهيبة ;Positive;Fake
+[20-30);female;shein;pants;5;البنطلون طلع اجمل من ما توقعت ولونه وقماشته حلوين;Positive;Fake
+[20-30);female;namshi;earrings;5;الحلق حلو مرة ويحلي مره حبيته ;Positive;Fake
+[20-30);female;namshi;earrings;5;الحلق مره شكله فخم باللبس وانيق عجبني;Positive;Fake
+[20-30);female;noon;sport mat;5;البساط حجمه كبير وحلو ثابت ما يتحرك افضل بساط قد شريته انصحكم فيه;Positive;Fake
+[20-30);female;noon;sport mat;5;الفرشة مرة حلوة وتنفع للتمارين الرياضية مريحة جدا;Positive;Fake
+[20-30);female;noon;skincare set;5;مرة تجنن هذه المجموعة صفت لي بشرتي من أول استخدام وريحتها حلوة وخفيفة على البشرة;Positive;Fake
+[20-30);female;noon;skincare set;5;قد ما أقول تهبل تهبل هذه ثاني مرة اطلب منها تصفي البشرة تخليها قزاز والحلو أنها تنفع لكل أنواع البشرة;Positive;Fake
+[20-30);female;namshi;bag;5;الشنطة راقية جدا والجلد حقها أصلي ولونها حلووو تجنن;Positive;Fake
+[20-30);female;namshi;bag;5;من أحلى الشناط اللي خذيتها خامة وشكل وعملية عشرة على عشرة صراحة;Positive;Fake
+[20-30);female;noon;Pots set;5;أفضل طقم قدور جربته واعتمدته الجرانيت حقها اصلي ومضمون وتسوي الأكل بطريقة جميلة انصحكم فيهم;Positive;Fake
+[20-30);female;noon;Pots set;5;القدور ممتازة مرة جربت أطبخ فيها أكثر من أكلة وللحين كأنها جديدة ما تغيرت ولا تخدشت خذوها بدون تفكير;Positive;Fake
+[20-30);female;noon;makeup brushes;5;الفرش مرة حلوة للميكب وفيها كل المقاسات وجودتها عااالية خذوها بدون تردد;Positive;Fake
+[20-30);female;noon;makeup brushes;5;من أفضل الفرش اللي جربتها للمكياج توزع الميكب بشكل حلوو وجميل ;Positive;Fake
+[20-30);female;noon;sport mat;5;الجودة جباارة بمعنى الكلمه تمرنت عليه تمارين مقاومه واثقال شديده ولاخرب لايفوتكم;Positive;Fake
+[20-30);female;noon;sport mat;5;طوله ممتاز جدا نفس الوصف بالاضافه للسماكة حلوه وبطلة ولا هي خفيفه ابد;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;اخذته لبنتي مقاس ثمانية عشر شهر وطلع مضبوط ولاحظت نوعيته ممتازه ويتحمل الكرف واهم حاجه انه يدفي أنصحكم فيه ;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;كياته مو طبيعيه يجنن والالوان منعشه ونفس الصوره أنصحكم فيه وبقوه ;Positive;Fake
+[20-30);female;noon;Mobile cover;5;حبيت اللون طالع أسود غامق فخخم وصدمني لانه طلع خفيف مره على اليد;Positive;Fake
+[20-30);female;noon;Mobile cover;5;فوق التوقعات بططل وشكله عجيب والنقطه الاهم انه المقاس مضبوط ;Positive;Fake
+[20-30);female;shein;backbag;5;حجمها مناسب جدا نفس الوصف وواسعه من جوا وتتحمل اغراض كثيره ;Positive;Fake
+[20-30);female;shein;backbag;5;عمليه درجه اولى وتحملت كثره استخدامي لها اعشقها واي صح اللي متردده عشان الالوان او الطبعه لاتشيل هم جت نفس الصوره ;Positive;Fake
+[20-30);female;amazon;Perfume;5;انا من عشاق زهره الياسمين واكثر عطر مقرب لرائحتها هو هذا العطر واكيد صار من عطوري المفضله الصباحيه;Positive;Fake
+[20-30);female;aliexpress;dress;5;نوعية القماش وجودته تجنن وجاء اللون نفس الوصف أنصحكم به ;Positive;Fake
+[20-30);female;noon;makeup brushes;5;واو لا جد ماتوقعت انه نعومتها فضيعه كذا استخدمها بشكل يومي ومحافظه على النعومه لاتترددون فيها ;Positive;Fake
+[20-30);female;noon;makeup brushes;5;حبيتها خفيفه وتدمج بشكل بطل وزين واكيد ماندمت عليها لاتفوتكم ;Positive;Fake
+[20-30);female;noon;Earphones;5;جميله وجودة الصوت ممتاز وافضل من المتوقع وسعرها مناسب جدا لجودتها ومواصفاتها;Positive;Fake
+[20-30);female;noon;Earphones;5;اكثر سماعه ماندمت اني اشتريتها اولا الصوت واضح ثانيا اذا رفعت الصوت ماتألم اذني حتى لو جلست عليها وقت طويل اوصي بتجربتها ;Positive;Fake
+[20-30);female;shein;T-shirt;5;لونها حلووو ومميز ولاتنسون اذا جيتوا تطلبون اطلبوا أصغر من مقاسكم بحرف لانها تجي كبيره شويتين ;Positive;Fake
+[20-30);female;shein;T-shirt;5;تجي بارده ونوعها خفيف ومع ذلك ماتمططت من كثره الغسيل مره اعجبتني ;Positive;Fake
+[20-30);female;shein;T-shirt;5;فوق التقييم الصراحه لونها مره حلو على الطبيعه والطباعه شكلها حلو ولاخربت مع اني كرفتها كرف نصيحه لاتفوتونها;Positive;Fake
+[20-30);female;shein;T-shirt;5;بنات تجنننن مره ومريحه بشكل ماينوصف ولونها جاي على كحلي غامق نفس الصوره تستاهل اكثرمن خمس نجوم ;Positive;Fake
+[20-30);female;namshi;earrings;5;الحلق يستاهل كل ريال اندفع فيه شكله ناعم وأنيق ويناسب اغلب التنسيقات ;Positive;Fake
+[20-30);female;namshi;earrings;5;حبيته شكله خورافي واللمعه شي ثاني تخطف القلب خوذوه وانتم مغمضيين ;Positive;Fake
+[20-30);female;namshi;earrings;5;يجنن بمعنى الكلمة وحجمه وسط يميل للصغر والحمدلله لبسته فتره طويله ولا واجهتني الالام ;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;الجهاز سريع وسهل الاستخدام وجاء نفس المكتوب بالوصف بالضبط والازرار فيها عربي وهذا احلى شي;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;التسخين ممتاز ويتوزع على كل الصحن او العلبه عشان كذا انصح به بشده وخصوصا انه فيه ضمان لمده سنتين ;Positive;Fake
+[20-30);female;amazon;candle;5;رائحتها منعشه ومريحه وتنتنشر حول المكان لو بس افك الغطاء اللي يحبون روائح النباتات بتعجبكم ;Positive;Fake
+[20-30);female;amazon;candle;5;من اروع الشموع اللي اشتريتها تساعد على الاسترخاء بعد يوم مجهد وطويل وحتى الرائحه تستمر لوقت طويل ;Positive;Fake
+[20-30);female;amazon;candle;5;على اني استخدمها بكثره الا انها طولت معي لين خلصتها وسعرها رخيص وجودة الرائحة عاليه ;Positive;Fake
+[20-30);female;noon;Camera;5;افضل كاميرا اصدرتها نيكون خيييال وجودة التصوير فيها رهيبة، والبطاريات تلقاها متوفرة بكل مكان انصح فيه;Positive;Fake
+[20-30);female;noon;Camera;5;الصراحة من افضل الكاميرات تهههببل وتصور الاشياء البعيدة بجودة ممتازة وواضحة، سعرها منناااسب ووزنها خفيف ;Positive;Fake
+[20-30);female;noon;Earphones;5;السماعة رههييبة دايم امدحها لاقاربي واوصيهم يشترونها سعرها مناسب وفيه عزل قوي ماتسمع الضجيج اللي حولك;Positive;Fake
+[20-30);female;noon;Earphones;5;الصدق يقال من افضل السماعات جودتها ممتازة جدًا وشحنها يدوم لاكثر من يوم وخفيفة على الاذن، انصحكم فيه وبشدة;Positive;Fake
+[20-30);female;Amazon;Watch;5;تصميم الساعة جممييل ورسمي وسعرها منااسب جدًا شريتها هدية لاخوي واعجبته مرره تناسب للرجال اكثثر، انصحكم فيها;Positive;Fake
+[20-30);female;Amazon;Watch;5;الصراحة تصميم وشكل الساعة رههييب ووممتاز ووزنها خفيف على اليد واعجبني فيها الجلد ;Positive;Fake
+[20-30);female;amazon;Perfume;5;ريحة العطر تههبل وصباحية ولا تزعج هذا ثالث مره اشريه، انصحكم تشترونه وينفع لكل الاوقات;Positive;Fake
+[20-30);female;amazon;Perfume;5;الصراحة العطر هذا من مفضلاتي يهبل يهبل وفوااح وثابت والسعر ممتاز;Positive;Fake
+[20-30);female;amazon;Building Sets;5;مثل هالالعاب ضروري تكون عند كل طفل، اللعبة ممتعة وبنفس الوقت تساعد الطفل في التركيز، وسعرها ممتاز;Positive;Fake
+[20-30);female;amazon;Building Sets;5;الصراحة انصحكم فيها اللعبة ممتازة وجميلة افضل هدية تهدينها لطفلك تنمي عنده مهارات التفكير رااائعة;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;الميكرويف رههيب وسهل يتسكر باب الميكرويف واعجبني فيه ضمان سنتين;Positive;Fake
+[20-30);female;amazon;Microwave Ovens;5;الصدق افضل ميكرويف جربته يههبل ولا قد خرب انصحكم فيه تصميمه وشكله جمميل;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;البسه وقت اروح للممشي وامشي ساعتين واقدر اقول انه خيييال روعة انصحكم فيه الحذاء جدًا مرييح;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;من افضل الاحذية الرياضية سعر مناسب وجودة ممتازة والتصميم رهييب ومرره مرييح ;Positive;Fake
+[20-30);female;aliexpress;coat;5;الجاكيت يجنن لونه وملمسه وخامته يهبل يهبل ويدفي مررره ;Positive;Fake
+[20-30);female;aliexpress;coat;5;الصراحة الجاكيت ممتاز يدفي مرره وبنفس الوقت حلوه باللبس والسعر جدًا منااسب انصحكم فييه وبقووة;Positive;Fake
+[20-30);female;amazon;smart phone;5;الجوال ممتاز وشحنه يدوم لفترة طويلة وسهل استخدامه، رائع جدًا لا يفوتكم;Positive;Fake
+[20-30);female;amazon;smart phone;5;انصحكم فيييه جودة التصوير بالجوال تفوق على افضل كاميرا رههييب وممتاز، وسعره مناسب وحجمه حلو;Positive;Fake
+[20-30);female;namshi;Necklaces;5;خيييال انصحكم فيه طول السلسال ممتاز ويناسب كثيير من التنسيقات وسعره منااااسب مره;Positive;Fake
+[20-30);female;noon;Pots set;5;لازم يكون بكل بيت جودة القدور ممتازة وسعرهم مناسب وشكلهم جمميل وحلو انصحكم فيها;Positive;Fake
+[20-30);female;noon;makeup brushes;5;الصراحة افضل فرش جربتهم، الجودة خيياال ممتازة والسعر مناسب مره وسهل تنظيفهم وناعمة على البشرة;Positive;Fake
+[20-30);female;noon;makeup brushes;5;طقم الفرش هذا لازم يكون عن كل بنت رههييب وفيه كل القطع اللي تحتاجينها وسعرها ممتاز انصحكم فيها يابناات;Positive;Fake
+[20-30);female;shein;backbag;5;الشنطة تهببل وتشيل اشياء كثييرة وخفيفة وشكلها روعة لا تفوتكم مره مناسبة وسعرها ممتاز;Positive;Fake
+[20-30);female;noon;Mobile cover;5;الصراحة افضل كفر جربته لجوالي، اكثر شيء اعجبني فيه ان ضد الخدش وسعره ممتاز لازم تشترونه;Positive;Fake
+[20-30);female;noon;Mobile cover;5;الكفر خورااافي وجودته ممتازة جربته ولا ندمت اني اشتريته يستاهل كل ريال;Positive;Fake
+[20-30);female;noon;TV;5;افضل تلفاز شريته شاشته خييااااال ووزنه خفييف الصراحة لا تتعدونه ;Positive;Fake
+[20-30);female;noon;TV;5;الصراحة ما ندمت اني شريت هالتلفزيون ممتاز واعجبني فيه منفذ تشبك الاب توب فيه، والسعر مناااسب انصححكم فيه;Positive;Fake
+[20-30);female;amazon;stylus;5;افضل قلم شريته لايبادي، جودته ممتازة وسعره مناسسب انصح الطلاب فيه الكتابة فيه سهلة ووممتعة;Positive;Fake
+[20-30);female;amazon;stylus;5;القلم راااائع وممتاز لا يفوتكم، وشحنه يدووووم لفترة طويلة رهيب ;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;الجاكيت ممتاز وخامتة رهيبة والتصميم جمميل غسلته اكثر من مره ولا كمش ولا تغير، انصصحكم تشترونه لاطفالكم;Positive;Fake
+[20-30);female;aliexpress;kids coat;5;الصراحة افضل جاكيت شريته لبنتي يددففي وخفيف وسعره ممتاز لا يفوتتكم;Positive;Fake
+[20-30);female;amazon;candle;5;رائحة الشمعة رهيبة حلوة مرره وتثبت بالجو تستاهل كل ريال ;Positive;Fake
+[20-30);female;amazon;candle;5;من افضل واروع الشموع اللي جربتها على الاطلاق لا تفوتككم سعرها مرره مناسبة وممتازة;Positive;Fake
+[20-30);female;shein;T-shirt;5;التيشرت خفييف وملمسه حلو وباارد  ما ندمت اني شريته رااائع انصحكم فيه;Positive;Fake
+[20-30);female;shein;T-shirt;5;طلبت نفس مقاسي وجاء مضبووط واللون نفس اللي بالصورة ممتاز التيشيرت يستاهل كل ريال;Positive;Fake
+[20-30);female;aliexpress;dress;5;الفستان روعة روعة وخامته حلوه غسلته كثثثر ولا تغير كأنه جديد انصحكم فيه;Positive;Fake
+[20-30);female;aliexpress;dress;5;الصراحة الفستان جمميل وتصميم مميز ولونه حلو لا يفوتكم لازم تطلبونه ;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;الكشاف رهييب وينور لابعد نقطة تقعد يومين بدون شحن ممتاز مره;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;من افضل الكشافات اللي جربتهم نوره قوووي وواضح وسعره روعة لا يفوتكم;Positive;Fake
+[20-30);female;shein;pants;5;البنطلون حلو وجاء مقاسه وطوله مضبوطيين جميل مره انصحكم فيه;Positive;Fake
+[20-30);female;namshi;earrings;5;تصميم الحلق وشكله روعة وممتاز ومميز ولا يسبب اي الم، لا يفوتتكم ;Positive;Fake
+[20-30);female;namshi;earrings;5;شكل الحلق خيييااال ينفع للدوامات وللمناسبات وحجمه مره حلو ولمعته واضحة، يستاهل انك تدلعين نفسك وتشترينه ;Positive;Fake
+[20-30);female;noon;sport mat;5;الصراحة افضل بساط رياضي جربته له عندي فوق الخمس سنين ولا تغير، خامته ممتازة;Positive;Fake
+[20-30);female;noon;sport mat;5;اي شخص يحب التمارين لازم يشتري هالبساط حللوه وخفيفة وتجي كبيرة، لا تفوتكم;Positive;Fake
+[20-30);female;noon;skincare set;5;رهيبة مجموعة المعجزة للبشرة ممتازة فعلًا وسعرها مناسب وفيه كل شيء تحتاجينه;Positive;Fake
+[20-30);female;noon;skincare set;5;الصراحة افضل مجموعة جربتها خامس مره اشتريها وبإذن الله اذا خلصت برجع اطلبها روعة روعة زادت نضارة بشرتي وتفتحت كثثثير من اول استخدام;Positive;Fake
+[20-30);female;namshi;bag;5;الشنطة فخمة باللبس وتناسب كثييير تنسيقات وتصميمها مميز تستاهل كل ريال ماندمت ابدًا اني شريتها;Positive;Fake
+[20-30);female;namshi;bag;5;من اروع الشنط اللي طلبتهم مرره حلوه وملفته تهبل تجنن انصحكم فيها يابنات وسعرها خيييال ;Positive;Fake
+[20-30);female;aliexpress;dress;5;الفستان خيياال يحلي الجسم مرة وطوله مناسب وسعره ممتاز ;Positive;Fake
+[20-30);female;aliexpress;dress;5;الفستان مره مميز وحلو وتقدرين تلبسينه على طريقتين الاولى مع الشال والثاني بدونه رهيب وفعلًا مميز;Positive;Fake
+[20-30);female;shein;pants;5;البنطلون روعة ويناسب على تنسيقات كثييرة وحبيت من عند الخصر انه مريح ما ندمت اني شريته وفعلًا يستاهل كل ريال;Positive;Fake
+[20-30);female;namshi;Necklaces;5;شكله مميز اعجبني طوله مو طويل ولا قصير يوصل حدود النحر وحجمه ممتاز;Positive;Fake
+[20-30);female;amazon;smart phone;5;استخدمه أغلب الوقت ورهيبه بطاريته جودتها عاليه لدرجه مااشحنه الا مره باليوم أنصح فيه ;Positive;Fake
+[20-30);female;amazon;smart phone;5;الجوال شكله رائع والصوت واضح والكاميرا تصويرها افضل من المتوقع ;Positive;Fake
+[20-30);female;shein;pants;5;خامته حلوه وبارد وخفيف ويجي واسع من تحت وضيق من فوق أنصحكم بشرائه خطير;Positive;Fake
+[20-30);female;shein;pants;5;شكله باللبس مره حلو ولونه عجيبب والمقاس مضبوط خوذوا نفس مقاسكم ;Positive;Fake
+[20-30);female;shein;pants;5;جودته عاليه واللون طالع رهييب واحلى من اللي بالصوره صدق ماراح تندمون عليه;Positive;Fake
+[20-30);female;noon;skincare set;5;من اروع منتجات البشره جربتهم شهرين وخففوا من اثار الحبوب واعطوا لمعه لبشرتي ;Positive;Fake
+[20-30);female;noon;skincare set;5;تستحق كل ريال اندفع فيها ترجع النضاره للبشره ومن استخدمتها وانا احس انه بشرتي حيويه وصافيه بكثير عن قبل;Positive;Fake
+[20-30);female;noon;skincare set;5;المجموعه هذه غنيه عن التعريف اكثر شي حسيته فادني هو التونر والسيروم وبشرتي تغيرت وصار فيها اشراقه ونعومه حلوه انصحكم فيها ;Positive;Fake
+[20-30);female;namshi;bag;5;فخمه وشكلها كشخه وحجمها صغير تشيل اغراض بسيطه مناسبه للطلعات السريعه او سهره;Positive;Fake
+[20-30);female;namshi;bag;5;أنيقه وجودتها وااو وطول السلسله قصير شوي وصح انها صغيره بس عميقه من جوا وفيها جيوب داخليه تستحق الشراء;Positive;Fake
+[20-30);female;namshi;bag;5;الشنطه روعه بشكل ماتخيلته وقماشها يهبل واحلى شي فيها لونها اسود ثقيل ومو باهت او اشهب;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;حلووه ولطيفه اعشق انها مريحه وخفيفه على الرجل مشيت فيها بالساعات ولا واجهت اي مشاكل تستحق 5 نجوم وبجداره ;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;المقاس جاء بالملي خوذوا نفس مقاسكم للجزم الرياضيه وحبيت بشكلها تداخل اللون السماوي مع الابيض نفس الصور المعروضه ;Positive;Fake
+[20-30);female;namshi;Sports Shoes;5;اكثر جزمه مرييحه اشتريتها اعجبني اتساعها من جوا بالاضافه كانت عندي مشكله انه بالجزم الثانيه الرجل تعرق بس هذه لا لو البسها فوق ست ساعات ;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;اضائته ممتازه مره في الليل وتعتبر عاليه توصل فوق عشر امتار وحجمه صغير وخفيف ;Positive;Fake
+[20-30);female;aliexpress;spotlight;5;المنتج ممتاز واكثر من رائع ويطول معك ومايحتاج الشحن الا بين فتره وفتره وفيه ثلاث مستويات للسطوع ;Positive;Fake
+[20-30);female;amazon;Watch;5;يستحق السعر المدفوع وزنها خفيف على اليد وشكلها جذاب وفخمه والجودة رائعه;Positive;Fake
+[20-30);female;amazon;Watch;5;شكلها كلاسيكي وبسيط اشتريتها هديه للوالد واعجبته مره انصح فيها وسعرها رخيص ومقدور عليه;Positive;Fake
+[20-30);female;amazon;Building Sets;5;اللعبه فيها قطع كثيره وتنفع للاطفال كثيرين الحركه وتريحهم من الجلسه على الاجهزه وممتعه تستحق الاقتناء;Positive;Fake
+[20-30);female;namshi;ملابس;2;جودة الملابس ممتازة لكن التوصيل يتأخر كثير اذا طلبت من بعض البراندات;Negative;Truthful
+[20-30);female;modanisa;ملابس;2;اقتنيت ٧ قطع راق لي فقط ٢ مما جعلني مستاءة للمال المهدور ولحماسي الشديد بغير فائدة;Negative;Truthful
+[20-30);female;shein;مزهرية ورود ( فازا);2;"المزهرية أو الفازا كانت بلاستيكية الصنع، ووزنها خفيف جدًا، بمجر لمسه بسيطة بإصبعك فإنها سوف تسقط بكل سهوله فلابد من أن تضع أو أن تملئ المزهرية بشيئ ثقيل كأحجار مثلا🌚، وأيضا حجمها أصغر من الصورة المعروضة في الموقع، ولكن تمتاز بلونها غير الباهت وكذلك بسعرها المناسب.
+ولا أنصح بشراءه من الموقع يوجد أفضل منه في متاجر أخرى.";Negative;Truthful
+under 20;female;Noon;headphone;3;سماعة جميلة وجيده الصوت لكن اصبح بها عطل بعد ثلاث شهور فقط من شرائها ;Negative;Truthful
+under 20;female;shein;Wool blouse;3;مقاسها كبير رغم اني اشتريت اصغر مقاس عندهم ;Negative;Truthful
+[20-30);female;instagram;watch;3;حجم الساعة أصغر مما توقعت ولكن لا بأس بها لأن شكلها جميل;Negative;Truthful
+[20-30);female;Chick Point;pullover;3;حلو بس توقعت الخامة أثقل شوي طلع خفيف يصلح صيفي بالنسبة للون نفس الصورة عجبني حتى القصة حلوة;Negative;Truthful
+[20-30);female;ali express;ذراع روبوت;3;المنتج وصلني بشكل سليم لكن مامعه اي ارشادات للتركيب او صورة توضح طريقة التركيب;Negative;Truthful
+[20-30);female;Lobo store;كفر آيباد;3;جودة الكفر متوسطه واذا كان فاتح يتغير لونه بسرعة;Negative;Truthful
+[20-30);female;shein;باقة ورد صناعية;3;"أولا شكل الورد الصناعي جميل ومطابق للصورة نوعًا ما
+في الصورة المعروضة في الموقع كانت عبارة عن باقة كبيرة الحجم وتحتوي على العديد من الورد ولكن عند القراءة في الوصف بتمعن عرفت أنها ليست باقة وإنما مجرد غصن واحد فقط يمكنك شراءه واذا أردت أن تحصل على باقة من الورد فلابد أن تشتري العديد منها، أي لم يتم توضيح ذلك في الصور، وأيضًا حجم الغصن كان أصغر من المتوقع، وبمجر أن تلمس ورقة الغصن بيدك فإنها سوف تسقط بكل سهولة، ولكن ألوان الورد جميلة وليست باهته.";Negative;Truthful
+[20-30);male;سبلاش;قمصان;3;قمصان جيدة ونوعية ممتازة وبقيمة اقل من التسوق عن طريق المحل ، تعدد المنتجات في الموقع الاونلاين يزيد من حيرتك وترددك عن تسوقك من المحل;Negative;Truthful
+[20-30);female;ali express;غطاء هاتف;3;لم يكن اللون الذي طلبته;Negative;Truthful
+[20-30);female;CVALEY;eye cream;5;المرطب جميل جدًا استخدمه بالليل بعد الميكب ويرطب تحت العيون ساعات كثيرة ويعطي شعور مريح بعد الاستخدام ;Positive;Truthful
+[20-30);female;selfridges;bag;5;الحقيبة كما هي معروضة جودة لون وتفاصيل وعملية شكلها أنيق وألوانها حلوة;Positive;Truthful
+under 20;female;shein;backpack;5;جيدة جدا وكبيرة لكنها لا تستحمل أغراض كثيرة ;Positive;Truthful
+[20-30);female;iherb;Sukin Facial Moisturiser;5;المنتج مره يجنن وممتاز في الترطيب درجه اولى بشرتي تميل للجفاف وتظهر قشور بيضاء وخصوصا بالشتاء اذا حطيته يعطيني احساس الارتواء ويختفي الجفاف لفتره طويله وشي ثاني حلو انه مايدبق واقدر استخدمه قبل الميك اب ، سعره حلو لحجمه ويطول معك 👌🏻;Positive;Truthful
+[20-30);female;Jarir;apple watch;4;المنتج لا يعلى عليه مره يساعد في الحياه الرياضيه يظهر عدد الخطوات ومعدل ضربات القلب ومعدل الحرق وحتى فيه عن الصفاء الذهني والاسترخاء ويوفر مزايا كثيره ;Positive;Truthful
+[20-30);female;Asos;dress;5;قماش الفستان رائع و ليس شفاف مثل ما ظننت، و المقاس مثالي ;Positive;Truthful
+under 20;female;shein;bag;5;مريحه لونها على الطبيعية جميييل ونفس الصوره بالضبط تكفي اشياء كثير مو بس كتب وواسعه من جوا ;Positive;Truthful
+under 20;female;shein;hair accessories;5;جدداً حلوه وتحلي الشعر ومرررا لطيفة على الشعر ;Positive;Truthful
+under 20;female;Noon;Medal;5;الصراحه اخذت وقت طويل عشان توصل ممكن اسبوعين تقريبا بس تستاهل الانتظار مرررا حلوه وشكلها جميل ونفس الصوره كمان ;Positive;Truthful
+[20-30);female;Chick Point;jacket;4;مرة حلو ومريح أخذت مقاسي بالضبط يجي اوفرسايز وخامته ثقيلة تدفي بس اللون جاء افتح من الصورة لكن جميل;Positive;Truthful
+[20-30);female;Chick Point;Pullover;4;لونه حلو ويدفي وخامته ممتازة بالنسبة للسعر بس قصته ما عجبتني مرة ;Positive;Truthful
+[20-30);Male;ali express;سماعات;4;"المنتج رهيب ما توقعت انه يدوم بالساعات بدون شحن 
+
+فيه عيب انه المفروض انه ضد الماء بس يوم جاحت بالماء بدت تطلع صوت غريب احيانا";Positive;Truthful
+[20-30);Male;amazon;شاومي 11T;5;الجوال اسطوري والصدق سعره هنا ارخص من باقي المنصات وسعره معقول والتوصيل بأقل من ٥ ايام;Positive;Truthful
+[20-30);Male;ali express;ساعة;5;الساعة طلعت افضل من المتوقع الصدق يوم شفته بالبداية حسبته نصبه والصدق  كسرعة توصيل وخدمة يستاهلون ٥ نجوم ;Positive;Truthful
+[20-30);female;نمشي;بجامة;4;الخامة تجنن لكن الاكمام ضيقة اذا برفعها وقت الوضوء 🙈;Positive;Truthful
+[20-30);female;اورانج ;مفرش سرير;5;اخذت اللون البيج لكن المفرش بدون مفرش سرير .;Positive;Truthful
+[20-30);female;تكانة;حقيبة;5;متجر راقي والبضاعة منتقاه و أصلية 100% ;Positive;Truthful
+[20-30);female;Theoutnet;جاكيت;5;"الجاكيت trench coat وحلو شكله واللون برضو حلو واشتريته للشتاء بس مايدفي ابببببدًا بالعكس يجيب البرد 
+القماش كان القماش اللي ضد المطر هذي الميزة انه كويس وقت المطر
+بس لو رجع فيني الوقت ثاني ماراح اشتريه بشتري واحد يدفي وقماشه غير 
+ثاني شيء اشتريت ميديم وسايزي سمول لان بالعادة الترينش كوت مفروض تاخذين اكبر من مقاسك برقم عشان يصير مناسب هذا صار وسيع لما اخذت ميديم فاللي بتشتريه تاخذ نفس سايزها بالضبط 😗";Positive;Truthful
+[20-30);female; noon;خرامة اذن;5;"كويسة ويجي معها حلق طبي كثااار أعتقد انهم ٥٠ حبة
+مرة سهلة للاستعمال وماتعور ابدًا حلوة";Positive;Truthful
+[20-30);female;Happakristin;عدسات طبية;5;"هذي براند عدسات كورية حلوة مرررررررة
+أولًا ماتحسين فيها ابدًا جربت يمكن كل ماركات العدسات العربية بما ان عندي ضعف نظر واكره النظارات واكره البسها 
+كانت افضل ماركة لي لنس مي بسبب الالوان الطبيعية وانها تحتوي على اكسجين فماتكتم عيني بس بعد هابا كرستين سحبت على ام لنس مي
+مرررررة رهيبة وخفيفة على العين اشتريت عدسات وونيونق اللي اسمها olive لونها كان كانه اسود بس على الطرف فيه لمعه
+لما البسها مايوضح اني لابسه عدسات قد مايوضح ان كان عيوني صحية ونايمة٢٤ ساعة واشرب موية كثير 🥹
+تهبل تخلي عيونك تلمع وأحلى مافيها ماتوسع بؤبؤ العين ماحب اصير كاني انمي على ان اللي تحب ترا يوفرون العدسات هذي حقات الكوسبلاي
+انيواي السعر رخيص مرة على انها طبية وعلى النظر شاملة كل شيء ماوصلت١٢٠ ريال حتى شامل التوصيل!! لنس مي العدسة لحالها ب١٦٠ غير التوصيل توصل ٢٠٠ وشوي
+ الباكجنق كيوت وكله قلوب 
+وصلتني على DHL بثلاث ايام بس ✨✨";Positive;Truthful
+[30-40);female;ديلي;ملابس أطفال ;5;جميله نوعا ما منتجاته ولكن مؤخرا إرتفعت الأسعار ;Positive;Truthful
+[20-30);female;amazon;اداة لتنعيم كعب الرجل;5;منتج ممتاز جدًا ويوفر جهد على المستخدم;Positive;Truthful
+[20-30);female;amazon;عطر;5;رائحة العطر جميلة جدا وانصح بشرائها;Positive;Truthful
+[20-30);female;shein;( كفر هاتف);5;كفر الجوال الذي وصلني كان مطابق تمامًا للصورة المعروضة في الموقع الإلكتروني، وأيضًا يتميز باللون والنقوش الواضحة غير الباهتة، وساعد بروز الكفر وزيادة سمكه في حماية عدسة الكاميرا من الخدش الناتج من الأسطح غير الناعمة، كل هذه المواصفات الجيدة يقابله سعر مناسب وفي متناول الجميع.;Positive;Truthful
+[20-30);male;Noon;عطر;5;رائحة جميلة كما هو مكتوب بالوصف وسعره مميز مقارنة بعطور اخرى وقمت بطلب ثلاث انواع كانت جيدة جدا ;Positive;Truthful
+[under 20);female;نمشي;حذاء رياضي;5;اكثر من رائع ومريح ووصلني اسرع مايمكن ومعروف ان خدمه نمشي هي الاسرع دائما ;Positive;Truthful
+[20-30);female;shein;ملابس;4;نوع القماش رائع;Positive;Truthful
+[20-30);male;Myprotein;مسحوقات خاصة بالرياضيين;5;اسعار منافسة ومنتج موثوق ولذيذ انصح الجميع بالشراء منه ;Positive;Truthful
+[20-30);female;shein;ملابس;5;المنتج جميل و مناسب لفصل الشتاء لونه نفس الصورة ;Positive;Truthful
+[20-30);female;باث اند بودي ووركس;شموعه;5;توصيل سريع وجوده عاليه;Positive;Truthful
+[20-30);female;نمشي;ملابس;5;ممتاز;Positive;Truthful
+[20-30);female;Noon;كتب تعليميه للأطفال;5;جيده;Positive;Truthful
+[20-30);female;amazon;البومات;5;طلبت البومات موسيقى، عملية الشراء كانت واضحه، التوصيل متأخر، الطلبه وصلت سليمه;Positive;Truthful
+[20-30);female;6th street;كنزة;5;جودة المنتج تبدو جيدة مبدئيًا والمقاس ايضًا جيد;Positive;Truthful
+[20-30);female;shein;بلوزة;4;"بلوزة أنيقة، لكنها ليست ثقيلة كما قد يوهم اسمها، قماشها ثقيل أي قطني غير مبطن إن كنت تسكن نجد فإن الربيع هو أنسب وقت لارتدائها، وبغض النظر عن اسمها فهي جميلة، يمكنك ارتداءها لوحدها أو تحت معطف. إن كنتم تحبون البلايز ذات الأكمام الطويلة فأنصحكم بها بشدة.. شكلها بالواقع أفضل من الكاميرا
+";Positive;Truthful
+[20-30);female;shein;جاكيت;4;"جاكيت جميل وأنيق للغاية وهو غير مبطن، فلا يصلح للأوقات الباردة، لكن لأنه واسع يمكنك ارتداؤه فوق الملابس، وأعيد أنه أنيق جدًا ومريح فأنصحكم به، وشكله بالواقع افضل من الكاميرا
+";Positive;Truthful
+[20-30);female;shein;هودي;3;"اللون الوردي فاقع ليس هادئ كما تُظهر الصورة، وهو مبطن فيناسب الشتاء، وعمومًا الصورة خادعة تُظهره أجمل من حقيقته، واسع من الأعلى أضيق من منطقة الخصر، وليس لها جيب(مخباة) للأيدي
+";Negative;Truthful
+[20-30);female;shein;بلوزة;5;"بلوزة صيفية باااردة جميلة وأنيقة للغاية، تناسب الدوامات، مريحة جدًا، وتبدو أنها عملية، أعجبتني كثيرًا وأنصحكم بها لا تفوتوها
+";Positive;Truthful
+[20-30);female;shein;جاكيت;5;"جميل وأنيق لكن ليس لدرجة الفخامة، ومبطن ودافئ ومريح، أعجبني وأنصحكم به
+";Positive;Truthful
+[20-30);female;Noon;ساعة;3;الساعة جميلة  لكن غير مريحة في اللبس;Negative;Truthful
+[20-30);female;Noon;لوحة ماوس;5;"المنتج ممتاز وتتحرك عليه الماوس بسلاسة
+استخدمته استخدام عادي ليس للألعاب وأجده حقق الغرض بامتياز";Positive;Truthful
+[20-30);female;Noon;سماعة;4;"السماعة مريحة حتى لو ارتديتها طويلًا
+والصوت فيها واضح جدًا ومرتفع، والميكرفون جودته مناسبة
+يعيبها عدم وجود أزرار للتحكم";Positive;Truthful
+[20-30);female;سيفي;فستان;3;فستان جميل وشكله بالواقع يطابق الصوره ولكن قماشة يتعفط بسرعه;Negative;Truthful
+[20-30);female;نمشي;ساعة;5;الساعه جمييله جدا;Positive;Truthful
+[20-30);female;اناس;فستان ;4;جميع الماركات في هذا المتجر معروفة ولا يمكن أن تكون بجودة اقل من المتوقع;Positive;Truthful
+[20-30);male;amazon;بطارية AA;5;لدي تجربة سابقة مع الشركة واصبحت اثق في كل منتجاتها وانصحكم فيها بحكم تجربتي لشركات بطاريات واجد 👍;Positive;Truthful
+[20-30);male;amazon;كيبورد;5;افضل كيبورد ممكن تجيبه لك الفلوس سواء من جودة صنع ولا البطارية ولا respones time لكن البائع ماكان واضح بتفاصيل المنتج وغلطان فيها;Positive;Truthful
+[20-30);female;Asos;جاكيت;4;نفس الصورة والمقاس مضبوط بس الاكمام طويلة;Positive;Truthful
+[20-30);female;Noon;سماعة;1;وصلت خربانه بس رجعوا فلوسي ;Negative;Truthful
+[20-30);female;Asos;جزمة;5;اخذت جزمه من شركة adidas المقاس الحمدلله كان مضبوط ولكن عيبها اللون تبي عنايه لانها تتوصخ بسرعه ;Positive;Truthful
+[20-30);female;Asos;شنطة ;4;المنتج ممتاز نفس الصوره والجوده ممتازه ولكن ما ناسبني الحجم جاني اكبر من الصوره وانا استخدامي كان للجامعه احس تنفع حق سفر او شاليه تاخذين فيها لبس لك 😂;Positive;Truthful
+[20-30);female;صبار ;miracle;5;يجنن الصدق والصدمه الاسعار وقت العروض ، الاستخدام قبل النوم وقبل لا احط مكياج يجنن مره وصغر لي المسام 👍🏻 ;Positive;Truthful
+[20-30);female;Asos;Shoes ;4;مريح جدًا ويتحمل الكرف والمشي المطول والشكل انيق وكاجوال يناسب تنسيقات كثيرة ;Positive;Truthful
+under 20;female;shein;مطارة;2;ما اعجبني مره لان كان مكتوب في وصف المنتج انها حافظة للحرارة والبرودة  ولما وصلتني طلعت م تحفظ لا حرارة ولا برودة + كانت بالبداية زينه م تسرب ولا شي بس بعدين بدت تسرب الماء وم صرت استعملها ;Negative;Truthful
+under 20;female;Noon;لانش بوكس;5;اشتريت المنتج وم توقعت يطلع بهذي الروعة استعمله يوميًا وم خرب فيه ولا شي وانصح فيه حتى ان سعره كان جدًا مناسب 👍🏻;Positive;Truthful
+[20-30);male;Jarir;جوال;5;ممتاز وعملي جداً;Positive;Truthful
+[20-30);female;نمشي;كعب;4;لونه جميل وسعره اجمل👍🏻;Positive;Truthful
+[20-30);female;اكسترا;ساعة ذكية;5;ساعة هواوي ممتازة وخفيفه واشحنها كل اسبوع;Positive;Truthful
+[20-30);female;ستايلي;بلوزة;5;مشابه لصورة تماما وقماشه جميل والمقاس مناسب وصحيح;Positive;Truthful
+[40-50);female;سلة (عطورات رسيس);عطر;5;العطر فواح وثابت ورائحته رائحة نظاافه ;Positive;Truthful
+[40-50);female;بهارات;صرة للقهوة والتوابل;4;طلبت وقت العروض وكان عرض حلو وسعره معقول وكانت مجموعه من البهارات المتنوعه بعضها كانت جيده وخصوصا البهارات المشكلة والكمون وبعضها مقبول لكن عمومًا تستحق التجربه وبكررها ان شاء الله 👍🏻;Positive;Truthful
+[40-50);female;ريبال;ممسحة;4;المنتج عملي للمساحات الصغيرة وفيه تقنيه مبتكره مميزة تسهل طريقة الأداء وعملي جداً لتنظيف الأبواب والنوافذ والجدران ;Positive;Truthful
+[20-30);female;amazon;حقيبه;3;عمليه والشكل مطابق لكن جودة القماش تبدو سيئة الشكل;Negative;Truthful
+[20-30);female;لا بيل;استشوار شعر;4;درجة حرارة الاستشوار ممتازة وسهل التعامل معه وتحريكه ;Positive;Truthful
+[20-30);female;Jarir;سماعه ;4;احببته لكن اشعر ان السماعه ليست ثابته;Positive;Truthful
+[20-30);female;اكسترا;جوال;3;جيد جدا لكن شحن البطارية ينفذ بسرعه;Negative;Truthful
+[20-30);female;shein;ملابس ;3;الملابس جميله لكن المقاسات في الصور غير دقيقه في يعض الثياب التي اقتنيتها كانت واسعة جدا جدا بحيث انها لا تلبس والبعض بدا جيد لكن ليس مثالي رغن انها مقاساتي;Negative;Truthful
+[40-50);female;نمشي;معطف;4;مناسب;Positive;Truthful
+[40-50);female;shein;حقيبة;3;جيد;Positive;Truthful
+[40-50);female;Jarir;جوال;5;تغليف جيد وتوصيل بوقت مناسب ;Positive;Truthful
+[30-40);female;نمشي;حقيبة;2;جيد ولكن لايوجد وصف دقيق وصور كافية ;Negative;Truthful
+[40-50);female;ali express;معطف;2;المنتج يختلف عن المعروض وخامته مختلفة تماما ;Negative;Truthful
+[20-30);female;نمشي;فستان;5;الجودة والمقاس ممتاز جداً;Positive;Truthful
+under 20;female;نمشي;جزمة;5;حلو ومقاساته كويسة وارخص من السوق ;Positive;Truthful
+under 20;female;نمشي;حقيبة;5;كويسة وتشيل ;Positive;Truthful
+[20-30);female;قولدن سنت;عطر ;5;جمييل جداً;Positive;Truthful
+[20-30);female;Noon;سماعة;5;كنت متخوفه ماتكون اصليه بس طلعت اصليه انصح فيها👍🏻;Positive;Truthful
+[20-30);female;نمشي;معطف;5;يدفي من قلبب وسعره راح يهز الميزانيه ثلاث شهور بس يستاهل👍🏻;Positive;Truthful
+[20-30);female;Noon;جهاز الكتروني ;2;سيء جداً;Negative;Truthful
+[20-30);female;Noon;سماعه;5;منتج جميل ورائع انصح به;Positive;Truthful
+[20-30);female;موقع سيفي;عطر ومنتجات عنايه بالبشره;1;المنتجات كلها مقلده للاسف;Negative;Truthful
+[40-50);female;سكستي تستريت;حقيبه;5;شكراً على جودة المنتج;Positive;Truthful
+[20-30);female;amazon;كوب حراري;3;المنتج كان كويس لكن على خلاف ماكتب انه يحفظ الحرارة مدة ١٠ ساعات، بعد التجربة صار يحفظ الحرارة مدة ٤-٥ ساعات فقط ;Negative;Truthful
+[20-30);female;فوغاكلوسيت;معطف ;5;رهيب والقماش جودته كويسه ;Positive;Truthful
+[50-60);female;Noon;حقيبة;5;منتج ممتاز وسعر معقول;Positive;Truthful
+[50-60);female;shein;فستان;1;خامة ردئية ;Negative;Truthful
+[20-30);female;amazon;سماعة بلوتوث;5;جميلة جدًا وخفيفه والمايك حقها يعتبر حلو مقارنه بسعرها;Positive;Truthful
+[20-30);female;سيڤي;حقيبة;5;جميل جداً والخامه جميلة وكبيره تكفي الكتب والايباد;Positive;Truthful
+under 20;female;Noon;ايباد;5;ممتاز.. توصيل سريع ومنتج في افضل حالاته من الموكل مباشرة;Positive;Truthful
+[20-30);female;shein;فستان;5;جميل جدًا الفستان ونوع قماشه ثقيل وصراحة بالنسبة لسعره اعطيه ١٠٠/١٠٠ مرره حلو ويستحق الشراء انصحكم فيه ;Positive;Truthful
+under 20;female;نمشي;حقيبة;4;جميل;Positive;Truthful
+[20-30);female;shein;فستان;4;حلو ;Positive;Truthful
+[20-30);female;نمشي;حقيبة;5;جيد;Positive;Truthful
+[20-30);female;Noon;دفاتر رسم ;3;جودة مقبولة بالنسبة للأسعار وسرعة التوصيل تُذكر ;Positive;Truthful
+[20-30);female;Noon;حقيبة ظهر للأطفال;5;الشنطة تجنن 👍🏼 حبيتها وحبيت حجمها جداً مناسب اللهم لك الحمد 😍;Positive;Truthful
+[20-30);female;Noon;كواية بخار ;5;الكواية تجنن وتكوي بتمريره وحده مررره حبيتها 🤩 وخصمها مره حلو على جودتها تعتبر لقطة 😋❤️;Positive;Truthful
+[30-40);male;Noon;ميزان الكتروني;5;منتج رائع;Positive;Truthful
+[40-50);female;قصة;مناديل قصة 500 مفرد;5;ممتازه وسعرها جدا معقول وجودتها رائعه والكميه مناسبة للسعر المعروض وراح اكرر التجربه;Positive;Truthful
+[40-50);female;متجر النوادر ;بخور;4;سعرها مره حلو بالنسبة لجودتها , الرائحه مقبوله ينفع بشكل يومي فقط ;Positive;Truthful
+[20-30);female;شي ان;مجموعه غطاء المخدات;4;مره حلوه المجموعه وغسلتها اكثر من مره ولا بهتت الالوان بس خياطتها مو واو ;Positive;Truthful
+under 20;female;شي ان;جوارب;5;اكثر شي حلو بالطلبيه هي;Positive;Truthful
+under 20;female;شي ان;قلادة;5;تجنن طلبتها لي ولاختي بس جت اغمق;Positive;Truthful
+under 20;female;شي ان;سلسلة مفاتيح;4;مره كيوت بس انها صغيره مره ;Positive;Truthful
+under 20;female;شي ان;ورق صابون;4;مره حلوه ولازم تكثرون عشان يتفاعل الصابون معكم ;Positive;Truthful
+under 20;female;شي ان;جزمة;3;جت مقاسي بالضبط وطالعه تجنن بالطبيعه;Negative;Truthful
+[20-30);female;amazon;مكياج ;5;جميل جدا وجودته جيدا وسعر مناسب ;Positive;Truthful
+[20-30);female;shein;ملابس ;5;الجوده مره حبيتها ماتوقعتها تكون زينه🥹 خاصتا ماركتdazy من شي ان مره حلوه ;Positive;Truthful
+[20-30);female;موقع ايوا eyewa;نظارة شمسية;5;نظارة جميلة جدًا وسعرها رائع، انصح بشكل عام للنظارات الطبية والشمسة والعدسات يوفر خيارات كثيرة ومرنة. ;Positive;Truthful
+[20-30);female;Noon;مكينة قهوة Black and decker ;5;جميلة جدًا وعملية تستطيع برمجتها لوقت الدوام او اي وقت آخر تجلس معك لسنوات ;Positive;Truthful
+[20-30);female;shein;فستان;4;جميل يصلح لمناسبات;Positive;Truthful
+[20-30);female;Noon;سماعة;5;المعروف لا يعرّف;Positive;Truthful
+[20-30);male;Noon;آيفون 14;5;"الآيفون غني عن التعريف،
+ ولكن عتبي على وزنه؛ ثقييييل!";Positive;Truthful
+[50-60);female;جودة;عصارة;3;سهلة التركيب والغسل وحجمه ممتاز;Positive;Truthful
+[50-60);female;amazon;أدوات رياضية ;5;اسعرها حلوه سرعة باتوصيل ;Positive;Truthful
+[50-60);female;Noon;اكل للقطط;4;منتجات عليه الجوده;Positive;Truthful
+[40-50);female;سنتربوينت;كرسي سياره للأطفال ;5;الكرسي رائع ومريح للطفل سواء جالس او نائم ;Positive;Truthful
+[40-50);female;shein;شال من الصوف;5;الشال دافي وخامته رائعه وناعمه وحجمه مناسب ;Positive;Truthful
+[40-50);female;فوقا كلوزيت;فستان سهره ;4;الفستان خامته رائعه لكن المقاس يحتاج ان تاخذ اصغر من المقاس المطلوب;Positive;Truthful
+[30-40);female;سنتربوينت;ملابس;5;جميل من الخامه والمقاس والتوصيل السريع;Positive;Truthful
+[30-40);female;نمشي;حذاء;5;رائع الشكل والمقاس ومريح ;Positive;Truthful
+[40-50);female;shein;ملابس;5;جميله ونفس صوره العرض;Positive;Truthful
+[40-50);female;amazon;راديو;5;كان جيد ونفس المواصفات المذكوره;Positive;Truthful
+[40-50);female;shein;ملابس;5;جميع القطع رائعة;Positive;Truthful
+[20-30);female;احد المتاجر التابعه لمنصة زد;ادوات للعناية بالقطط ;4;الدراي فود جيد تقبلته القطه تماماً وأحبته ، المناديل المبلله رااائعه جداً رائحتها لطيفه ووصلتني حبتين ( حبه مجاني ) ايضاً مناديل الاسنان رائحتها منعشه ، الرمل كميته كبيره وجيده ;Positive;Truthful
+[20-30);female;shein;جاكيت;5;الجاكيت رائع ورهيب والخامه كويسه يدفي مره ، الخياطه نظيفه وجودته ممتازه جدا حتى بعد الغسل لايتغير ابدا;Positive;Truthful
+[20-30);female;ستايلي;فستان;5;اعجبني الفستان اللذي قمت بـ اختياراته من قماش وتصميم ;Positive;Truthful
+(under 20);female;shein;كنزة صوف;4;"اكمامها طلعت كبيرة
+";Positive;Truthful
+(under 20);female;shein;خرز يضئ في الظلام;5;"يجنن وفيه 15 لون
+";Positive;Truthful
+(under 20);female;shein;لباس علوي;4;"تجنن حرفيا وتنفع مع كل شي
+";Positive;Truthful
+(under 20);female;shein;سلك اكسسوارات;4;"طلبت مقاس 1 على بالي بيصير نحيف بس طلع سميك مرا مرة
+";Positive;Truthful
+(under 20);female;shein;خاتم;4;"مرةة يجنن ويتوسع ويتصغر من ورا
+";Positive;Truthful
+(under 20);female;shein;كارديجان;4;"حلوة مرة بس طلعت ممرررةة كبيرة مع اني حطيت سمول بس عطيتها اختي
+";Positive;Truthful
+(under 20);female;shein;جوارب;4;"مرةة كاواي
+";Positive;Truthful
+(under 20);female;shein;كارديجان;4;"تجننن حرفياا
+";Positive;Truthful
+(under 20);female;shein;بلوفر;4;"حلو بس اللون مو نفس الصورة
+";Positive;Truthful
+(under 20);female;shein;بلوفر;1;"طالع كانه مقلوب ومرة لااا ما انصصحكممم
+";Negative;Truthful
+(under 20);female;shein;خاتم;4;"يجنن بس واسع علي يحتاج يد شوي كبيرة
+";Positive;Truthful
+(under 20);female;shein;اكسسوارات خرز;4;"حلو مرة بس لو انتم من النوع اللي يحب يسوي ورد وضفدع وكرز فيها مارح ينفع الخيط لانه كبير انصحكم ب5.0
+";Positive;Truthful
+(under 20);female;shein;حذاء;4;"حلوةة مرة بس جيبوا على قياسكم
+";Positive;Truthful
+(under 20);female;shein;خاتم;4;"حلو بس انه يدي صغيرة ما جاء على قياسي صار واسع شوي
+";Positive;Truthful
+(under 20);female;shein;لمبة فطر;4;"كيوت مرة وما يحتاج بطارية يشتغل من نفسه
+";Positive;Truthful
+(under 20);female;shein;ايلاينر;4;"المزيل مو نفس اللي توقعته بس الايلاينر ثابت لابعد درجة ما ينشال بموية لازم مزيل
+";Positive;Truthful
+(under 20);female;shein;حقيبة;4;"واسعة وفيها جيوب كثيرة
+";Positive;Truthful
+(under 20);female;shein;حقيبة;4;"تجنن وكبيرة تكفي عبايتي
+";Positive;Truthful
+(under 20);female;shein;كتاب تخزين أقراط ;4;"حلو واكبرمن الصورة بكثيرر
+";Positive;Truthful
+(under 20);female;shein;علبة مجوهرات;4;"حلوة وكبيرة تضف كل خواتمك
+";Positive;Truthful
+(under 20);female;shein;أقراط;4;"تجنن بس اصغر من الصورة انصحكم فيها+ نو ثقيل مرة تحس ثقله وسط
+";Positive;Truthful
+(under 20);female;shein;قلادة;4;"بلاستيكه عريض مرة
+";Positive;Truthful
+(under 20);female;shein;حقيبة;4;"حلوة وفيها جيبة صغغيررة من جوا
+";Positive;Truthful
+(under 20);female;shein;قلادة;4;"حلو بس ترا يجي بكيس مو ب ورقة سلاسل
+";Positive;Truthful
+(under 20);female;shein;تنورة;4;"جت على مقاسي وخامتها تجننن
+";Positive;Truthful
+(under 20);female;shein;دفتر;4;"حلو بس صغير
+";Positive;Truthful
+(under 20);female;shein;ورق  زينة;4;"حلوة بس اصغر من اللي توقعته بحجم يد رضيع
+";Positive;Truthful
+(under 20);female;shein;طقم مجوهرات;4;"حلو بس القرط فيه مشكلة يعلق احيانا بالاذن انتبهوا!!
+";Positive;Truthful
+(under 20);female;shein;قلادة;4;"حلوة بس القلوب احيانا تضابق وتصير وحدة فوق وحدة تحت ضبطوها قبل اللبس
+";Positive;Truthful
+(under 20);female;shein;قلم الكتابة على الشاشة;5;"مرة يجنن بس انتبهوا ترا فيه قطعة شفافة على رأس القلم لا تشيلونها هي اساسا كذا ولو تنتبهون بالصور القطعة الشفافة موجودة بس انا ما شفتها لأنها مو واضحة
+";Positive;Truthful
+(under 20);female;shein;منشفة;4;"حلوة بس ترا اللون اللي يجيك عشوائي
+";Positive;Truthful
+(under 20);female;shein;ملصقات;4;"تجنن🫶
+";Positive;Truthful
+(under 20);female;shein;طوق شعر;4;"حلوات بس مو على الشعر المربوط يصلح على المفرود اكثر
+";Positive;Truthful
+(under 20);female;shein;حامل قلم;4;"يجنن مرة كفى كل اغراضي
+";Positive;Truthful
+(under 20);female;shein;مجموعة قلائد;4;"حلوة بس تصدي بسرعه
+";Positive;Truthful
+(under 20);female;shein;قلادة;4;"حلوة مرةة وما صدت معي ابداا
+";Positive;Truthful
+(under 20);female;shein;خاتم;4;"شكله حلو ينفع للمناسبات
+";Positive;Truthful
+(under 20);female;shein;حقيبة;3;"اصغر من اللي توقعته
+";Negative;Truthful
+[20-30);female;Noon;محول;5;"تؤدي الغرض وسعرها راائع
+استخدمها لتوصيل usb سماعة سوني اللاسلكية في الايفون والصدق فكت أزمة
+أنصحكم بها";Positive;Truthful
+[20-30);female;Noon;حامل جوال للسيارة;4;"ممتازة وما تخلي الجوال يطيح
+لكن انتبهوا أثناء تركيبها في السيارة والجوال ركبوها بمكان مناسب";Positive;Truthful
+[20-30);female;Noon;كوب قهوة;2;"لونه بالواقع مو جميل
+وصغير من عند المسكة
+وصغير عمومًا";Negative;Truthful
+[20-30);female;Noon;حذاء رياضي;4;"أول أسبوعين من تجربته حسيته مو مناسب لحجم قدمي كأنه العرض أصغر
+لكن مع الأيام والتعود صار مريح جدًا";Positive;Truthful
+[20-30);female;stradivarius;بنطلون;5;طلبت سابقا من عندهم بنطلون جينز وكانت جودة القماش والمقاس مثاليين ورجعت طلبت بنطلون جينز من لون اخر وعجبني جدا;Positive;Truthful
+(under 20);female;shein;هيلهوب;4;مو مبطن ابدا ابدا بس انه اثقل من اللي بالمحلات;Positive;Truthful
+(under 20);female;shein;روج;4;قلوس مخلوط مع روج لونه رهيب ويصلح للدوامات والكشخة الخفيفة وما يدبق بس ما ظنيت انه ثابت صورت لكم اللون بس;Positive;Truthful
+(under 20);female;shein;هودي;4;"مقاسي بالضبط ،جدا حلو بس خامته مو ثقيلة يعني خفيفة اكثر
+";Positive;Truthful
+(under 20);female;shein;خاتم;4;"الحجر لونه رهيب ويتوسع ويتصغر بس ينكسر بسرعة مرة ثاني مرة اشتريه
+";Positive;Truthful
+(under 20);female;shein;بنطلون;4;"لو اكتب ستين سطر ما اقدر اوصف قد ايش هو يجنن تقدر توسعه وتضيقه من فوق ومريح بشكل رهيب وخامته جيدة وحجمه مناسب لي
+";Positive;Truthful
+(under 20);female;shein;فرشاة شعر;4;"جدا تجنن تفك التشابك بشكل رهيب جدا بس جتني بعض الاسنان معفطة
+";Positive;Truthful
+(under 20);female;shein;ايلاينر;4;"يجنن والفرشة حقته مو ثابتة وخشنة لا كانها فرشة رسم.
+";Positive;Truthful
+(under 20);female;shein;قلادة خرز;4;"حبيت بس مو كبير مرة يعني يكفي الرقبة وواسع شوي زيادة
+";Positive;Truthful
+(under 20);female;shein;سلسلة مفاتيح;4;"جيدة بس حجمها صغير
+";Positive;Truthful
+(under 20);female;shein;كنزة صوف;4;"خامتها لطيفة جدا ولونها حلو ومرتبة جدا تنفع على البلاطين اكثر من التنانير
+";Positive;Truthful
+(under 20);female;shein;قلم هايلايتر;4;"مرة يجنن لمعانه لونه ابيض + معليش على جودة الصورة
+";Positive;Truthful
+(under 20);female;shein;بنطلون رياضي;4;"مرةة زينة وخامتها ناعمة ولطيفة حبيت مرة ويستاهل جدا السعر
+";Positive;Truthful
+(under 20);female;shein;قبعة;4;"حلوة وناعمة جدا وبرضو واسعة تكفي الشعر وما تلصق بالراس
+";Positive;Truthful
+(under 20);female;shein;خرز;4;"الالوان جدا مميزة وجيدة وما تلاقيها باي صندوق خرز عامة مررةة صغير حجم الخرز بس يدخل بالخيط ، ما اتوقع تقدر تسوي فيه اي شكل مثل وردة او ما شابه
+";Positive;Truthful
+(under 20);female;shein;قطاعة أطراف;4;"هو جيد بس ما عرفت كيف استخدمه 💀
+";Positive;Truthful
+(under 20);female;shein;ربطة شعر;4;"جداا جيدة تجمع كل الشعر بشكل جيد وقوية بس بنفس الوقت ما تضغط على الشعر بحيث تشده
+";Positive;Truthful
+(under 20);female;shein;ملصقات;3;"يجيك بس صفحتين كل صفحة 20 لصقة ويشبهون بعض مو مرة انصحكم
+";Negative;Truthful
+(under 20);female;shein;تنورة;4;"جيدةة جدا بس انها تحتاج كوي تيجيك معفطة
+";Positive;Truthful
+(under 20);female;shein;قطاعة ورق;4;"جيدة وتقص كل شي
+";Positive;Truthful
+(under 20);female;shein;خاتم;4;"حلو مرة بس انه معقد شوي الحلو فيه تقدر تضيق وتوسع كل شي ما يهم صغر يدك
+";Positive;Truthful
+[20-30);female;nice one;شامبوو;5;رائع، يخفف نفشة الشعر;Positive;Truthful
+[20-30);female;Asos;بلوفر;5;جمييل جداً و يدفي و شكله أنيق;Positive;Truthful
+[20-30);female;نمشي;حذاء;5;جودة المنتج ممتازه وبسعر مناسب;Positive;Truthful
+[20-30);female;نمشي;شنطة;5;رائعة جدًا نفس الصوره بالضبط وصلتني ;Positive;Truthful
+[20-30);female;Asos;بنطلون;5;البنطلون جيد لكن المقاس ليس مناسب ١٠٠%;Positive;Truthful
+[20-30);female;asos;بنطال;5;كنت أعاني من البحث عن شراء بنطال يجمع جميع الصفات المطلوبة من حيث القماش واللون والمقاس لكن ليس بعد استلام المنتج فالمواصفات مناسبة تمامًا للموجودة في الموقع، لا استطيع الانتظار لطلب باقي الألوان ;Positive;Truthful
+[20-30);female;ريفي;روب استحمام;3;كنت ارى الكثير من الاعلانات حول منتجات الموقع فقررت تجربة الموقع، بالنسبة لي من اهم مواصفات روب الاستحمام هو جودة القماش العالية لكن قماش المنتج لم يرضي توقعاتي كان اسوء مما توقعت اما المقاس واللون فكان مطابق لمواصفات الموقع ;Negative;Truthful
+[20-30);female;ستايلي;بلايز;5;المقاس ضابط مره واللون يجنن;Positive;Truthful
+[20-30);female;nice one;مكياج ;5;الجودة مره حلوه ;Positive;Truthful
+[20-30);female;سيفي;فرشة بلشر ;5;كانت جداً جميلة وعملية واخذته بسعر مرهه خيالي في وقت التخفيضات ;Positive;Truthful
+[20-30);female;اوسوس;اي شدو ;1;كان جداً سيء من ناحية التغليف لمنتجات التجميل مافيه اي اهتمام لتغليف ووصلتن متكسر ومتدمر ، تقييمي لاوسوس من ناحية منتجات المكياج فقط ;Negative;Truthful
+[20-30);female;instagram;شنط صغيرة;5;كانت تجربة جداً جميلة وتم توصيله باسرع وقت  ;Positive;Truthful
+[20-30);female;ستايلي;كريم يدين ;5;ماركه معروفه وكان عليه تخفيض حلو الحمدلله ;Positive;Truthful
+[20-30);female;shein;جاكيت;5;كان رائع وجودة القماش رائعة وتنفع للشتاء كونها دافئة، الف شكر للمصداقية 🤍;Positive;Truthful
+[20-30);female;shein;جزمة ;2;طلبت لون وجاء لي لون ثاني 🥹;Negative;Truthful
+[20-30);male;shein;معطف;5;جيد جدا والمقاس راكب جدا والقماش ايضا;Positive;Truthful
+[20-30);male;زيرو فايف;شاشه حمايه;3;انفك بسرعه جدا لكن حمايته جيده للامانه;Negative;Truthful
+[20-30);female;نمشي;حذاء رياضي;4;جودة الحذاء ممتازه بشكل عام وشكله حلو ونفس الي بالصوره لكن المفترض انه للرياضة ويكون مريح بس المنتج يعتبر ثقيل نوعا ما وضيق من الامام والاعلى يكون ماسك ف لازم تاخذ مقاس اكبر من مقاسك بحيث ما يضايقك ;Positive;Truthful
+[20-30);female;Noon;قلم لجميع الأجهزة;3;القلم يمشي الحال حده للي يبي يكتب نوتات واشياء للدراسة ما ينفع ابد للرسامين ولا يدعم راحة اليد وعيبه الاكبر ان راس القلم حديد يضايق بالكتابه بس كتابته حلوه ولا يقطع معك ويشحن بسلك مو بلوتوث;Negative;Truthful
+[20-30);male;amazon;مذربورد ;4;تغليف ممتاز;Positive;Truthful
+[20-30);male;amazon;معالج Ryzen 5 5600G;5;معالج اقتصادي جميل ;Positive;Truthful
+[20-30);female;shein;كنزة ;3;جيد المقاس جيد لكن القماش لم يكن نفس التوقعات;Negative;Truthful
+[20-30);female;الشتاء والصيف;لابتوب ;4;التغليف كان ممتاز لكن الطلب تأخر و التواصل مع الشركة كان صعب جدًا ;Positive;Truthful
+[20-30);female;متجر رايلز;ساعة;3;تغليف بسيط جدًا ، شحن الساعه بسرعه ينتهي ، توصيل سريع ;Negative;Truthful
+[20-30);male;Easy store;اشتراك يوتيوب سنة;5;الوضع حتى اللحظة ممتاز وكما مدون في الوصف تماما، لكن لن يتضح التقييم النهائي قبل ان تتم السنة دون تعطل الاشتراك.;Positive;Truthful
+(under 20);female;shein;حقيبة;5;منتج جميل و سعر مناسب جدا 👌🏼👌🏼;Positive;Truthful
+(under 20);female;Noon;عطر;5;جميل جدا ;Positive;Truthful
+[20-30);female;shein;معطف;4;ملمس القماش غريب قليلا ولكن القطعة جميلة جدا;Positive;Truthful
+[20-30);female;shein;بلوزة;5;جيدة جدا والمقاس ممتاز ;Positive;Truthful
+[20-30);female;نمشي;حقيبة;4;الحقيبة جميلة وانصح بشرائها;Positive;Truthful
+[20-30);female;shein;بلوزه;4;جميل جاء نفس اللون والمقاس اللي طلبته ;Positive;Truthful
+[20-30);female;Noon;ايباد ;5;اصلي ومعه كل ملحقاته وضمانه ;Positive;Truthful
+[20-30);female;shein;فستان ;4;ممتاز وعجبني ;Positive;Truthful
+[40-50);female;Noon;حقيبه;5;ممتاز;Positive;Truthful
+[20-30);female;shein;حقيبه ;1;حجمها صغير جدا ;Negative;Truthful
+[20-30);male;الشمس والرمال;جزمات ;5;المنتج كان نفس المعلن عنه ومريح وفعال للرياضه ;Positive;Truthful
+[20-30);male;Sports direct;حذاء رياضي;5;منتج اصلي وبسعر منخفض;Positive;Truthful
+[20-30);male;Adidas website;حذاء للقدم;5;حذاء مريح جدًا و انسيابي ، باطن الحذاء خفيف جدًا بحيث لا تحس بثقله .;Positive;Truthful
+[20-30);male;amazon;Elden Ring Guide book;5;"من حسن الحظ أني وجدت المنتج متوفر وبالسعر المناسب، وكون ""طوق الأقدمين"" لها مكانة خاصة في قلبي، قررت أن أحصل على جميع المقتنيات لها، وبالجودة الأعلى كذلك.";Positive;Truthful
+[20-30);male;amazon;قلم ايباد;4;قلم رائع يفي بالغرض وسهل الاستخدام والاقتران مع الآيباد، يمكنك استعماله لساعات دون الحاجة لإعادة شحنه، يتميز بسعره المنخفض جدًا مقارنة بالأقلام الأخرى، يعيبه أن جودته أقل من قلم آبل الأصلي.;Positive;Truthful
+[20-30);female;متجر;كوب;5;الصراحة روعة ;Positive;Truthful
+[20-30);female;نمشي;Shoes ;5;التوصيل سريع ;Positive;Truthful
+[20-30);female;نمشي;Shoes ;5;منتج جيد ونفس الصوره واللون;Positive;Truthful
+under 20;male;shein;تيشيرت;3;ممتاز لكن القماش جودته ليست ممتازه وليست سيئه;Negative;Truthful
+[20-30);female;بيرسونال شوبر;شنطة;5;سرعة في التوصيل، وسرعة في الرد😍;Positive;Truthful
+[20-30);male;Jarir;كتاب;5;مكتبة جرير غنية عن التعريف، الخدمة كويسة والكتاب ممتاز كجودة ومحتوى (تم اقتراحه لي من قبلهم);Positive;Truthful
+[20-30);male;نمشي;تيشيرت;5;الجوده حلوه جداً;Positive;Truthful
+[20-30);male;زيوت الاعشاب السبعه;زيت شعر;1;سيء وما افادني ;Negative;Truthful
+[20-30);female;سيفي;Shoes ;4;جمييل وجوده جميل لكن اللون مختلف قليلا عن الصوره ;Positive;Truthful
+[20-30);female;shein;فستان;5;جوده جيده جدا  ومطابق لصوره تماما;Positive;Truthful
+[20-30);female;اوناس;فستان;5;خامة الفستان رائعة وعالية الجودة، كذلك التغليف جيد وأنيق، والتوصيل  سرييع جدًا كما ذكر في الموقع، أكرر تجربتي;Positive;Truthful
+[20-30);female;Jarir;سماعة ايربودز;5;سريعين من ناحية التوصيل، استغرق اقل من اربعة ايام،  يصل المنتج مغلف ومعه ورقة الضمان;Positive;Truthful
+[20-30);female;متسوقة شخصية ;حقيبة;4;جودة المنتج ممتازة و لكن تفاجئت بالحجم اصغر من الصوره بكثيير ;Positive;Truthful
+[20-30);female;متجر ضفة;كتاب;5;والكتاب مغلف بشكل جيد فقط التوصيل تأخر أكثر من المتوقع.;Positive;Truthful
+[20-30);female;amazon;سائل تنظيف;5;المنتج مطابق للمواصفات، ووصلني بحالة سليمة.;Positive;Truthful
+[20-30);female;جولدن سنت;عطر;4;"""العطر أصلي ومطابق للمواصفات المذكورة، كذلك التغليف ممتاز.
+السلبيات:
+السعر مرتفع جدا.""";Positive;Truthful
+[30-40);female;Asos;جزمه رياضيه ;5;من افضل الجزم الرياضيه مريحه جداً وتناسب المشي لمسافات طويله ما تتعب القدم، السعر مرتفع قليلاً لكن المنتج يستاهل ;Positive;Truthful
+[40-50);male;دار التدمرية للنشر والتوزيع;كتاب;4;المكتبة ليست كبيره وتحوي الكثير من الكتب الدينية واسعار الكتب رخيصه جدا;Positive;Truthful
+[40-50);male;لومار للعزل الحراري LLumar;عازل حراري;3;غالي جداً وشغله نظيف;Negative;Truthful
+[40-50);male;اكسترا;جهاز;3;كل خياراتك متوفره لكن تحتاج تنتظر ساعه عشان تلقى اجابه للاستفسار;Negative;Truthful
+[40-50);male;مؤسسة الحقيبة الشتوية;ملابس;5;اسعار الحقائب الشتوية من افضل الاسعار وكذلك الاضافات الاخرى مثل البطانيه والجاكيت والبلوفر ويتم وضع اغراض كل شخص في كيس والتسليم سريع جداً ويتوفر الدفع بالشبكة;Positive;Truthful
+[40-50);male;قصر الاواني QASR ALAWANI;اواني;4;اسعار جيده وتخفيضات حقيقية و ماركات متعددة;Positive;Truthful
+[20-30);male;amazon;قاعدة تثبيت السماعة أسفل الطاولة;5;منتج جودته ممتازه , وحجمه مناسب جدأ ولا ياخذ مساحه كبيره يوجد لاصق اضافي;Positive;Truthful
+under 20;female;Asos;بنطال;5;خامه ممتازه ونفس الصوره;Positive;Truthful
+[20-30);female;اكتان;فستان;5;طلبت اكثر من فستان من عندهم كانوا مره حلوين و جودتهم حلوه;Positive;Truthful
+[20-30);female;تيتانيوم سنيكرز;حذاء;5;رااائع مريحة مره و شكل جميييل;Positive;Truthful
+[20-30);female;amazon;كريم جسم;4;الكريم ترطيبه حلو وقوامه ثقيل شبيه بالفازلين حلو لموسم الشتاء;Positive;Truthful
+[20-30);female;amazon;ميزان امتعة;4;الميزان استخدامه سهل وسريع والتعليمات واضحه لكن لاحظت انه صار فيه لخبطه بالوزن بعد ماوزنت شناط كثير ورا بعض يعني لازم يكون فيه بريك بينهم.;Positive;Truthful
+[20-30);female;سكّة الطيب;عطر (دهن العود💘);5;منتج رائع ثباته ممتاز ومناسب لسعره. جودة التغليف رائعة وسرعة التوصيل أيضًا👍🏻;Positive;Truthful
+[20-30);female;Asos;جاكيت;3;مقبول شكلًا، كأنه جاكيت مطري. مناسب لأجواء الامطار لكنه مختلف عن الصورة، جودته غير ملائمة لسعره وكنت برجعه لولا أن استعملته;Negative;Truthful
+[20-30);female;noon;كرسي مكتبي;5;رائع وسهل التركيب ومريح جدًا ومناسب. لونه مختلف نوعًا ما بس جميل. القماش صعب بالغسل، لكنه أفضل من الجلد بالنّسبة لي.;Positive;Truthful
+[20-30);female;Asos;هوديز;5;جميل وخامه جميله والماقاس مضبوط;Positive;Truthful
+[20-30);female;سنتربوينت;ساعه ذكيه;1;وصلتني خربانه;Negative;Truthful
+[20-30);female;shein;بنطال;5;نوع القماش حلو;Positive;Truthful
+[20-30);female;اروماتك;عطور;5;العطر جدًا جميل و ثباته عالي جدًا الرائحة مميزة و الصعر جدًا مغري بعد خصم نهاية العام 🤩;Positive;Truthful
+[20-30);female;سنتربوينت;فستان;4;جميل لكن خفيف جدا لاينفع للبرد القارص;Positive;Truthful
+[20-30);female;noon;شنطة;3;طلبتها ورجعتها صراحة لان حجمها كبير ومايناسبني ولا كشنطه ظهر مناسبه جدا بس انا كنت ابغاها تكون اصغر :);Negative;Truthful
+[20-30);female;amazon;عدة خياطة جراحية 🧐;5;"منتج جميل ساعدني بالتدريب على خياطة الجروح أنصح به عدا انه حصلت مشاكل في التوصيل وتم وضع التاريخ الخاطئ
+يرجى من المسؤولين تصحيح الخطأ";Positive;Truthful
+[20-30);female;shein;بنطال جينز اسود;5;البنطال مريح و عملي و لونه اسود جميل و يحلي الجسم ، انصح الكل فيه 👍🏼;Positive;Truthful
+[20-30);female;بوتيكات;ماسك ليلي;4;حلو ومنعش ويرطب كثير اصحى واحس فيه فرق لكن يحتاج استمرارية لنتيجه مرضيه;Positive;Truthful
+[20-30);female;iherb;كريمات;5;موقع جميل ومرخص واسعار جميله وسهل الاستعمال;Positive;Truthful
+[20-30);female;aliexpress;ستارة واقية من الحشرات للباب;5;الستارة جدًا ممتاز لحماية الباب من الحشرات الطائرة اصبحت استطيع فتح الباب مدة طويلة دون الانزعاج من دخول الحشرات الى داخل المنزل;Positive;Truthful
+[20-30);female;ايكيا;دولاب;5;شهادتي مجروحة في ايكيا يعني كل منتجاتهم عالية الجوده✨;Positive;Truthful
+[20-30);female;دار لينا;عباية;1;هذا المنتج سيء ليس كما في الصورة والجودة أقل من عادية خياطنا يخيط أفضل من متجر متخصص بالعبايات;Negative;Truthful
+[20-30);female;shein;ساعه يد;5;شكلها بسيط لكن انيق و الجلد نوعه كويس ، انصح فيه;Positive;Truthful
+[20-30);female;قولدن سنت;ميك اب;5;جودة الميك اب ممتازة و مناسبة للاستخدام اليومي;Positive;Truthful
+[20-30);female;shein;تنوره;5;مره اعجبتني التنورة صرت كاني *انمي قيرل*;Positive;Truthful
+[20-30);female;amazon;اكل قطط;3;‏رأيي في المنتج المحايد حيث قطتي الأولى أحبته وكان مناسب لها اما الأخرى فتغير لون شعرها من أبيض إلى أسود بسببه مع العلم قطط الاول هجين بلدي و شيرازي والقطة الثاني هجين هميلايا و شيرازي;Negative;Truthful
+[40-50);female;فوغاكلوسيت;جاكيت;4;طلبت استرجاع متعاونين;Positive;Truthful
+[40-50);female;ممتاز;متاز;5;جميله جدا أنصح بها بشدة;Positive;Truthful
+[40-50);female;shein;بلوفر;5;ممتاز يفوق الخيال;Positive;Truthful
+[40-50);female;amazon;ايباد;5;رائع;Positive;Truthful
+[40-50);female;instagram;ديور;5;جداً رائع;Positive;Truthful
+[40-50);female;هوم سنتر;صنية شاهي;5;ممتازه روعه وانا خقيت عليه الصنيه;Positive;Truthful
+[30-40);female;نون;جهاز بخار:);5;صراحة ما جربته حتى الآن والله يكفينا شر الصخاين (:;Positive;Truthful
+[30-40);female;بيت التحميص;قهوة;5;ممتاز جداً وبطل بعيد التحربة مراراً وتكراراً;Positive;Truthful
+[30-40);female;نون;مظله 🫣;4;بالنسبه لسعره جيد ويفي بالغرض;Positive;Truthful
+[30-40);female;amazon;شنطة;5;ممتاز وبطل ودائماً اشتري منه;Positive;Truthful
+[30-40);female;نايس;أواني;5;جمييييل جداً وأعيد التجربة;Positive;Truthful
+under 20;female;ستايلي;جزمة;5;حلوة نفس الصورة والمقاس ، كل يوم البسها ولا تغيرت ولا تأثرت بالاستخدام الكثير;Positive;Truthful
+[20-30);female;نون;منتجات عناية;5;منتج ممتاز ويغني عن عيادات الجلدية;Positive;Truthful
+[20-30);female;فوغاكلوسيت;جزمة;5;المنتج وصل متأخر شوي;Negative;Truthful
+[20-30);female;الماجد للعود;عطر;5;اخخخخ أجمممل عططر ريحة ثبااات باختصار العطر ثقيل خفيف;Positive;Truthful
+[20-30);female;مارلو;مكنسة روبوت;5;"منتج رائع للغاية سهل الاستخدام يمكنكم تحديد خريطة المنزل وتوجيه المكسنة للمكان المُراد تنظيفه؛ تستطيع تفادي السقوط عند الدرج. ايضاً تتضمن خاصية التعقيم بالأشعة فوق البنفسجية.
+منتج مميز ويستحق الشراء👌🏻";Positive;Truthful
+[20-30);female;H&M;بلوفرات أطفال;4;خامه رائع وجوده عالية وسعره بعد العرض جميل لكن المقاسات صغيرة;Positive;Truthful
+[20-30);female;بيت التحميص;قهوة;4;القهوة جيدة لكن طلبتها توصلني مطحونة ووصلتني بدون طحن;Positive;Truthful
+[20-30);female;حساب في انستقرام وليس منصة معروفة.;سديرية رجالية ;5;منتج رائع، وخامة ممتازة ودافئة، أنصح به.;Positive;Truthful
+[20-30);female;amazon;سماعة جوال;5;حرصت على شراء سماعة أبل السلكية وأعجبتني;Positive;Truthful
+[20-30);female;زارا;معطف;4;كنت اتمنى لو يوجد صورة لخامة المعطف عن قرب;Positive;Truthful
+[20-30);female;ستايلي;فستان شتوي;5;الفستان جدًا جميل ومناسب على الجسم كأنه مفصل;Positive;Truthful
+[20-30);female;instagram;شنطة;4;الشنطة رائعة ومثل الصورة، لكن لم يناسبني حجمها;Positive;Truthful
+[20-30);female;shein;طوق;5;رائع جدًا;Positive;Truthful
+[20-30);female;6 ستريت;تيشيرت رياضة;1;فاااشل جداً و عكس الصورة تماما و الواضح ان منتجاتهم تقليد كانت اول و اخر تجربة;Negative;Truthful
+[20-30);female;amazon;استشوار;5;استشوار ريبون رائع على مر السنوات لا يتغير;Positive;Truthful
+[20-30);female;shein;ملابس شتاء;5;فساتين شتوية جدا ناعمة وأنيقة تصلح للاجتماعات الأسبوعية، منتج لو عادني الزمن لاشتريته مجددًا;Positive;Truthful
+[20-30);female;Asos;جزمة رياضية;5;جميلة جداً ولونها بالواقع احبى من الصور ومريييييحة انصحكم فيها;Positive;Truthful
+[20-30);female;shein;حذاء;5;كان حذاء للاطفال وجدت اشباهه بسعر مضاعف بأماكن اخرى;Positive;Truthful
+[20-30);female;اروماتية;فواحة كهربائية;4;"اقتنيت الفواحة الصغيرة العطر رائحته مميزة وباردة؛ تستطيعون تحديد وقت (البخات) وتحديد وقت رش العطر من ثانية حتى ١٠ ثواني مثلاً. انصح بشرائها";Positive;Truthful
+[20-30);female;موقع صفقات المستودع ;دفاية زيت;5;سعر مميز وخدمة سريعة;Positive;Truthful
+[20-30);female;amazon;مكعبات صابون غسالة الصحون;5;حفاظًا على مالكم اشتروا مكعبات الصابون من امازون فقط لأنه يغسل لكم اطباقكم بنصف ريال للمكعب الواحد;Positive;Truthful
+[20-30);female;amazon;سماعة بلوتوث;5;السماعة رائعة جدًا وشحنها يجلس بالأيام ❤️‍🔥;Positive;Truthful
+[20-30);female;زارا;فستان;5;خيال شهادتي فيهم مجروحة .. ما قد طلبت منهم شيء و تحسفت;Positive;Truthful
+[20-30);female;amazon;سماعة بلوتوث;5;سماعة بلوتوث للرأس، خيالية شحنها لمدة ١٠ دقايق يعطيك ٤ ساعات تستمع فيها وبشكل عام لو شحنتها فل تخدمك أكثر من ٥٣ ساعة;Positive;Truthful
+[20-30);female;shein;ليقنز;5;مريح جدا وسترتش يناسب جميع الاجسام، مريح على الجسم;Positive;Truthful
+[20-30);female;الابلكيشن حقهم اروماتيك;عطر;5;رائع جداً كان اعلان بس يسوى المدح;Positive;Truthful
+[20-30);female;بوتيكات;كوب قهوة حافظ للبرودة;2;اللون الذي على الكوب سيء يتقشر مع الأيام!!;Negative;Truthful
+[20-30);female;ستايلي;بجامة;4;سعر متوسط خامة عادية;Positive;Truthful
+under 20;female;جنتوشوب;باوربنك;5;جميل جداً جودتها عاليه جداً ;Positive;Truthful
+under 20;female;نايس ون;عطر;2;حجمه جميل ورائحته فواحه وجميله;Positive;Truthful
+[20-30);female;فورديل ;فستان;5;"المنتج افضل من المتوقع 
+المقاس مناسب جدا وعاش معي وقت طويل";Positive;Truthful
+[20-30);male;amazon;قطع الكمبيوتر ;4;كل شيء كان كويس الل اللوح الام تاخرت تاخير وحتى يوم وصلت تمرمطت عشان اخذها وانا دافع توصيل كله بسبب شركة ارامكس كانت تجربه معهم سيئه جدًا;Positive;Truthful
+[30-40);female;shein;حقيبه ;3;جميل ولكن حجمها صغير يختلف عن الصوره المعلن عنها;Negative;Truthful
+[20-30);female;shein;بلايز;5;البلوزة ممتازة نفس الصورة وأجمل، كل من شافها علي يمدحها..;Positive;Truthful
+[50-60);female;shein;بناطيل جلديه;5;البنطلون جوده ومقاساته مضبوطة;Positive;Truthful
+[20-30);female;amazon;جزمة سبورت;5;الجزمة خفيييفة كأني أمشي على غيمة، تستاهل كل ريال دفعته فيها;Positive;Truthful
+[50-60);female;shein;جونتي شتوي;5;رررائع وجودة عالية وانيق;Positive;Truthful
+[40-50);female;shein;معطف;3;قطعة لابأس بها ينقصها الجودة في الصنع;Negative;Truthful
+[30-40);female;نون;اله وبر الملابس;5;اله ممتازه يجب ان تكون عند كل ام تشيل الوبر من الملابس وترجع القطعه كأنها جديده;Positive;Truthful
+[30-40);female;shein;حقيبه اطفال;5;شنطه جميله وخامتها حلوه وتشيل اغراض البيبي كلها;Positive;Truthful
+[30-40);female;shein;معطف ;5;نفس المقاس المطلوب ;Positive;Truthful
+[50-60);female;نون;حقيبة;3;المنتج في الصورة فخم وشكله ذو درجه عالية من الجوده لأتفاجأ انه عادي جدا;Negative;Truthful
+[20-30);male;amazon;مواد تنظيف;5;ارخص من الموجود بالسوق واصلي;Positive;Truthful
+[40-50);female;shein;ملابس;4;قماش جيد جداً اللون جميل المقاس مضبوط كما في جدول القياسات;Positive;Truthful
+[50-60);female;عطور شجاع;عطر;3;رائحته نفاذه وثابته ولكن لاتعجبني تذكرني برائحة السجائر ماحبيتها لكنهاأعجبت بنتي عليها بالعافيه;Negative;Truthful
+[20-30);male;دار شميم;عطر;5;عطر مميز وجميل ، اعجبني سرعة التوصيل وطريقة التغليف 😍;Positive;Truthful
+[40-50);female;farfetch;حقيبه;5;المنتج ذو جوده ممتازه بنفس الحجم والمقاسات المذكوره;Positive;Truthful
+[20-30);male;نون;سماعة;4;جيدة لسعرها المناسب، وتؤدي الغرض;Positive;Truthful
+[30-40);female;shein;ساعة;4;جميله شكلها يبان فخمه مرره مو قد سعرها ابدا;Positive;Truthful
+[30-40);female;نون;مناكير;4;مره حلو لونه ممتاز وقوام المناكير حلو;Positive;Truthful
+[30-40);female;shein;كفرات جوال;5;حلو له مسكه وتصير ستاند للجوال سواء بالطول او بالعرض ومع غطاء لحماية الكاميرا اعجبتني الحركه;Positive;Truthful
+[50-60);female;امازون;مكنسة;5;رائع جدا . مريحة . وعملية ;Positive;Truthful
